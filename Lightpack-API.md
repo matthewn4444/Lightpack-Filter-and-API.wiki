@@ -1,5 +1,25 @@
 This API uses dlib for sockets and standard library srd::string and std::vector classes.
 
+API List:
+- [Lightpack (constructor)](https://github.com/matthewn4444/Lightpack-API-Lib/wiki/Lightpack-API#lightpacklightpackconst-string-host-unsigned-int-port-const-vectorint-ledmap-const-string-apikey--)
+- [getProfiles](https://github.com/matthewn4444/Lightpack-API-Lib/wiki/Lightpack-API#vectorstring-lightpackgetprofiles)
+- [getProfile](https://github.com/matthewn4444/Lightpack-API-Lib/wiki/Lightpack-API#string-lightpackgetprofile)
+- [getStatus](https://github.com/matthewn4444/Lightpack-API-Lib/wiki/Lightpack-API#status-lightpackgetstatus)
+- [getCountLeds](https://github.com/matthewn4444/Lightpack-API-Lib/wiki/Lightpack-API#int-lightpackgetcountleds)
+- [getAPIStatus](https://github.com/matthewn4444/Lightpack-API-Lib/wiki/Lightpack-API#result-lightpackgetapistatus)
+- [setColor](https://github.com/matthewn4444/Lightpack-API-Lib/wiki/Lightpack-API#result-lightpacksetcolorint-n-int-r-int-g-int-b)
+- [setColorToAll](https://github.com/matthewn4444/Lightpack-API-Lib/wiki/Lightpack-API#result-lightpacksetcolortoallint-r-int-g-int-b)
+- [setGamma](https://github.com/matthewn4444/Lightpack-API-Lib/wiki/Lightpack-API#result-lightpacksetgammafloat-g)
+- [setSmooth](https://github.com/matthewn4444/Lightpack-API-Lib/wiki/Lightpack-API#result-lightpacksetsmoothint-s)
+- [setBrightness](https://github.com/matthewn4444/Lightpack-API-Lib/wiki/Lightpack-API#result-lightpacksetbrightnessint-s)
+- [setProfile](https://github.com/matthewn4444/Lightpack-API-Lib/wiki/Lightpack-API#result-lightpacksetprofilestdstring-profile)
+- [lock](https://github.com/matthewn4444/Lightpack-API-Lib/wiki/Lightpack-API#result-lightpacklock)
+- [unlock](https://github.com/matthewn4444/Lightpack-API-Lib/wiki/Lightpack-API#result-lightpackunlock)
+- [turnon](https://github.com/matthewn4444/Lightpack-API-Lib/wiki/Lightpack-API#result-lightpackturnon)
+- [turnoff](https://github.com/matthewn4444/Lightpack-API-Lib/wiki/Lightpack-API#result-lightpackturnoff)
+- [connect](https://github.com/matthewn4444/Lightpack-API-Lib/wiki/Lightpack-API#result-lightpackconnect)
+- [disconnect](https://github.com/matthewn4444/Lightpack-API-Lib/wiki/Lightpack-API#void-disconnect)
+
 # Constructor
 
 ### ```Lightpack::Lightpack(const string& host, unsigned int port, const vector<int>& ledMap, const string& apikey = "")```
@@ -39,14 +59,6 @@ Returns the status of the API from Prismatik
 Returns:
 - Lightpack::RESULT::BUSY
 - Lightpack::RESULT::IDLE
-
-### ```RESULT Lightpack::connect()```
-
-Connects to Prismatik server on the same computer so that the rest of the API commands can run.
-
-Returns:
-- Lightpack::RESULT::OK
-- Lightpack::RESULT::FAIL
 
 # Set Methods
 
@@ -134,6 +146,14 @@ Return:
 - Lightpack::RESULT::FAIL
 - Lightpack::RESULT::BUSY
 - Lightpack::RESULT:::NOT_LOCKED
+
+### ```RESULT Lightpack::connect()```
+
+Connects to Prismatik server on the same computer so that the rest of the API commands can run.
+
+Returns:
+- Lightpack::RESULT::OK
+- Lightpack::RESULT::FAIL
 
 ### ```void disconnect()```
 
