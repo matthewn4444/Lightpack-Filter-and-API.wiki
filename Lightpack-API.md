@@ -1,6 +1,6 @@
 This API uses dlib for sockets and standard library srd::string and std::vector classes.
 
-API List:
+API:
 - [Lightpack (constructor)](https://github.com/matthewn4444/Lightpack-API-Lib/wiki/Lightpack-API#lightpacklightpackconst-string-host-unsigned-int-port-const-vectorint-ledmap-const-string-apikey--)
 - [getProfiles](https://github.com/matthewn4444/Lightpack-API-Lib/wiki/Lightpack-API#vectorstring-lightpackgetprofiles)
 - [getProfile](https://github.com/matthewn4444/Lightpack-API-Lib/wiki/Lightpack-API#string-lightpackgetprofile)
@@ -19,6 +19,19 @@ API List:
 - [turnoff](https://github.com/matthewn4444/Lightpack-API-Lib/wiki/Lightpack-API#result-lightpackturnoff)
 - [connect](https://github.com/matthewn4444/Lightpack-API-Lib/wiki/Lightpack-API#result-lightpackconnect)
 - [disconnect](https://github.com/matthewn4444/Lightpack-API-Lib/wiki/Lightpack-API#void-disconnect)
+
+Enums:
+- Lightpack::RESULT 
+  - OK
+  - FAIL
+  - BUSY
+  - NOT_LOCKED
+  - IDLE
+- Lightpack::STATUS 
+  - ON
+  - OFF 
+  - DEVICE_ERROR 
+  - UNKNOWN
 
 # Constructor
 
