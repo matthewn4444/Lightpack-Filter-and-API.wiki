@@ -33,6 +33,9 @@ if (!lightpack.open()) {
 }
 ```
 
+#### API List
+- [lightpack.open()](#lightpackopen)
+
 ### `lightpack.open();`
 
 - **Return**: true or false depending if it has connected
