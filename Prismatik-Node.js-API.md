@@ -40,7 +40,7 @@ prismatik.connect(function(isConnected) {
    } else {
       console.log("Failed to connect to Prismatik");
    }
-});
+}, options);
 ```
 
 ### API List
