@@ -1,1 +1,19 @@
-TODO
+#Installation
+
+## With Installer
+
+1. Download the installer here: [setup.exe](https://github.com/matthewn4444/Lightpack-Filter-and-API/releases/download/v0.5.0b/setup.exe)
+
+2. Run setup.exe
+
+3. Literally just keep pressing **Next**, then **Install**
+
+##With package
+
+1. Download the package: [lightpack-filter.zip](https://github.com/matthewn4444/Lightpack-Filter-and-API/releases/download/v0.5.0b/lightpack-filter.zip)
+
+2. Extract the package to a folder
+
+![Extracting folder](http://i.imgur.com/vvGvZEv)
+
+3. Run 
