@@ -44,6 +44,8 @@ prismatik.connect(function(isConnected) {
 ```
 
 ### API List
+- [prismatik.connect(fn, opts);](a)
+
+### `prismatik.connect(fn, opts);`
 
 
-### ``
