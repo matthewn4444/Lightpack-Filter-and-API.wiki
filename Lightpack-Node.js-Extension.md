@@ -18,7 +18,7 @@ var lightpack = require("./lightpack");
 
 ### Overview
 
-### lightpack.open();
+### `lightpack.open();`
 
 - **Return**: true or false depending if it has connected
 
