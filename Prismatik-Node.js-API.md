@@ -44,7 +44,9 @@ prismatik.connect(function(isConnected) {
 ```
 
 ### API List
-- [prismatik.connect(fn, opts);](a)
+- [prismatik.connect(fn, opts)](#prismatikconnectfn-opts)
+- [prismatik.getCountLeds(fn)]()
+- [prismatik.getProfiles(fn)]()
 
 ### `prismatik.connect(fn, opts);`
 
@@ -55,6 +57,28 @@ prismatik.connect(function(isConnected) {
    - _apikey_: if Prismatik specifies for an API key, then you have to match it
 - **Callback:** first argument is if socket has successfully connected to Prismatik
 
-Connects to Prismatik with the options specified. If no options specified, it will use the defaults. The callback is triggered after connection or timeout with the first argument as a boolean to see if it connected or not. This does not mean that Lightpack has connected. Normally you lock after calling this.
+Connects to Prismatik with the options specified. If no options specified, it will use the defaults. The callback is triggered after connection or timeout with the first argument as a boolean to see if it connected or not. This does not mean that Lightpack has connected. Normally you [lock]() after calling this.
 
+### `prismatik.getCountLeds(fn);`
+
+- **Params:** fn - callback function
+- **Callback:** first argument is a number multiples of 10 if connected, 0 if not
+
+Returns the number of LEDs this API is connected to.
+
+### `prismatik.getProfiles(fn);`
+
+- **Callback:** first argument is an array of profile names (strings) made using Prismatik
+
+### `prismatik.getProfile(fn)`
+
+- **Callback:** first argument is the current Prismatik's profile name (a string)
+
+### `prismatik.getStatus(fn)`
+
+- **Callback:** first argument is one of the following
+   - "status:on"
+   - "status:off"
+   - "status:device error"
+   - "status:unknown" 
 
