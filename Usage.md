@@ -8,7 +8,7 @@ Make sure you setup Media Player Classic (go [here](https://github.com/matthewn4
 
 _These settings will take in affect when the USB is plugged in_
 
-![Lights settings](http://i.imgur.com/hOsOVXS.png)
+![Lights settings](http://i.imgur.com/Me8Yhw9.png)
 
 1. Enable Lights: Switch button that will turn lights off or on
 
@@ -22,5 +22,16 @@ _These settings will take in affect when the USB is plugged in_
 
 ## Positioning
 
+![Positions settings](http://i.imgur.com/PiNsgNT.png)
+
+1. Edit LEDs Positions: When you hover over an LED, it will make all the other LEDs grey color and the one you hover is red. The rectangles show where the colors will be averaged to send to the lights at the back of the television.
+
+2. Fullscreen: enter fullscreen mode to edit the LED positions
+
+3. Width Percentage: this defines the width of the vertical LEDs (left and right)
+
+4. Height Percentage: this defines the height of the horizontal LEDs (top and bottom)
+
+5. Restore Defaults: reset the the sliders and LEDs to their default values
 
 ## Connection
