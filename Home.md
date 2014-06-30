@@ -23,6 +23,15 @@ Go [here](d) for compile and building instructions.
 - How to use the Lightpack filter interface
 - Updating the Lightpack filter interface
 
+# API Reference
+
+- Overview
+- C++ API (Lightpack device)
+- C++ API (Prismatik)
+- Lightpack Node.js extension
+- Application Mutex Node.js extension
+- Prismatik Node.js API
+
 #Build
 
 1. Build Lightpack C++ API
