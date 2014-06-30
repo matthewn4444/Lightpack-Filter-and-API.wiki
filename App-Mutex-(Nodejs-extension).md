@@ -20,6 +20,29 @@ var mutex = require("./app-mutex");
 var mutex = require("./app-mutex");
 var m = mutex.create("nw-Application");
 ```
+
+**Params**: Specify any name for this mutex as a string.
+**Return**: A number handler
+
 Each mutex is just a number that is handled in the extension itself; this is similar to how setTimeout and setInterval are handled.
 
 When the application closes, all mutexes will automatically close and get garbage collected so you do not necessarily need to destroy the mutexes. You should destroy them when you logically do not need them.
+
+### Get the name of the mutex
+
+```js
+mutex.getName(m);
+```
+
+**Params**: Handler that was gained by ```mutex.create```
+**Return**: String name of the mutex if it exists, otherwise, it will return null
+
+### Destroy a mutex
+
+```js
+mutex.destroy(m);
+```
+**Params**: Handler that was gained by ```mutex.create```
+**Return**: nothing
+
+Destroys a mutex if exists. If it doesn't exist, nothing happens. You are not required to destroy the mutex before the application closes because it will automatically do it by itself.
