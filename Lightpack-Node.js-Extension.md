@@ -18,6 +18,52 @@ var lightpack = require("./lightpack");
 
 ### Connect to Device
 
+`lightpack.open();`
+
+**Return**: true or false depending if it has connected
+
+### Reconnect to Device
+
+`lightpack.tryToReopenDevice();`
+
+**Return**: true or false depending if it has connected
+
+### Close Devices
+
+`lightpack.closeDevices();`
+
+### Set single color to 1 LED
+
 ```js
-lightpack.open();
+lightpack.setColor(n, r, g, b);
+lightpack.setColor(n, rgb);
 ```
+
+**Params:** n - which LED (0->10 or more) to set the color
+**Params:** r - red color (0->255)
+**Params:** g - red color (0->255)
+**Params:** b - red color (0->255)
+**Return:** true or false if it worked (or is connected)
+
+**Params:** rgb - a combination of colors as a single number, you can specify it [here]()
+
+### Set multiple LEDs by multiple colors
+
+`lightpack.setColors(rgbArray)`
+
+**Params:** rgbArray - an array of colors with the following format
+- rgb array: [r,b,g]
+- single rgb value: rgb
+- skip led: -1
+
+#### Example
+
+```js
+lightpack.setColors([
+   [255, 0, 0],    // LED 0 - Red
+   -1,             // LED 1 - Skip
+   [0, 255, 0],    // LED 2 - Green
+   (255 | 255 & 0xFF00 | 0 & 0xFF0000) // LED 3 - Yellow
+]);
+```
+
