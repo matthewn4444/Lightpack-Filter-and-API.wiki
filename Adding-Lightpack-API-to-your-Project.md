@@ -6,8 +6,6 @@
 
 TODO
 
-# Directshow Filter
-
 # Node.js
 
 ## Lightpack Node.js API
