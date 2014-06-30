@@ -27,3 +27,12 @@
 1. Go to **Programs and Features** from Control Panel
 
 2. Find **Lightpack Filter** and double click it and choose **yes** to uninstall ![Uninstall](http://i.imgur.com/lUcwlkI.png)
+
+3. Keep pressing **next** for it to uninstall
+
+4. You will see this dialog if you opened the interface before. If you press **yes**, then it will delete your settings file on your computer. ![Settings](http://i.imgur.com/HqwA9hs.png)
+
+5. Done
+
+##From package
+
