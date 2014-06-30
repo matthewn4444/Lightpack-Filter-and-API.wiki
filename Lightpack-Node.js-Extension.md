@@ -18,4 +18,6 @@ var lightpack = require("./lightpack");
 
 ### Connect to Device
 
-`lightpack.open();`
+```js
+lightpack.open();
+```
