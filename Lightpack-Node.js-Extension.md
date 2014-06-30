@@ -40,9 +40,13 @@ lightpack.setColor(n, rgb);
 ```
 
 **Params:** n - which LED (0->10 or more) to set the color
+
 **Params:** r - red color (0->255)
+
 **Params:** g - red color (0->255)
+
 **Params:** b - red color (0->255)
+
 **Return:** true or false if it worked (or is connected)
 
 **Params:** rgb - a combination of colors as a single number, you can specify it [here]()
@@ -55,6 +59,7 @@ lightpack.setColor(n, rgb);
 - rgb array: [r,b,g]
 - single rgb value: rgb
 - skip led: -1
+
 **Return:** true or false if it worked (or is connected)
 
 #### Example
