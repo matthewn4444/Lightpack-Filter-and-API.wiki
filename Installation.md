@@ -12,8 +12,6 @@
 
 1. Download the package: [lightpack-filter.zip](https://github.com/matthewn4444/Lightpack-Filter-and-API/releases/download/v0.5.0b/lightpack-filter.zip?p=232)
 
-2. Extract the package to a folder
-
-![Extracting pointer](http://i.imgur.com/vvGvZEv.png)
+2. Extract the package to a folder ![Extracting pointer](http://i.imgur.com/vvGvZEv.png)
 
 3. Run 
