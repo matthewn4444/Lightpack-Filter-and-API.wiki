@@ -10,7 +10,7 @@ To build one of the following, you must do everything above it since it will be 
 5. Build the Lightpack filter interface
 6. Build the installer file
 
-## 0. Getting the Source
+## 1. Getting the Source
 
-## 1. Build Lightpack C++ API
+## 2. Build Lightpack C++ API
 
