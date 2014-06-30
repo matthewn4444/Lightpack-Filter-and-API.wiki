@@ -35,6 +35,19 @@ if (!lightpack.open()) {
 
 #### API List
 - [lightpack.open()](#lightpackopen)
+- [lightpack.tryToReopenDevice()](#lightpacktrytoreopendevice)
+- [lightpack.closeDevices()](#lightpackclosedevices)
+- [lightpack.setColor(n, r, g, b)](#lightpacksetcolorn-r-g-b)
+- [lightpack.setColors(rgbArray)](#lightpacksetcolorsrgbarray)
+- [lightpack.SetColorToAll(r, g, b)](#lightpacksetcolortoallr-g-b)
+- [lightpack.setSmooth(n)](#lightpacksetsmoothn)
+- [lightpack.setGamma(n)](#lightpacksetgamman)
+- [lightpack.setBrightness(n)](#lightpacksetbrightnessn)
+- [lightpack.setColorDepth(n)](#lightpacksetcolordepthn)
+- [lightpack.setRefreshDelay(n)](#lightpacksetrefreshdelayn)
+- [lightpack.getCountLeds()](#lightpackgetcountleds)
+- [lightpack.turnOn()](#lightpackturnon)
+- [lightpack.turnOff()](#lightpackturnoff)
 
 ### `lightpack.open();`
 
@@ -149,6 +162,6 @@ Returns the number of LEDs this API is connected to.
 
 Turns on the LEDs.
 
-### `lightpack.turnOff();
+### `lightpack.turnOff();`
 
 Turns off the LEDs.
