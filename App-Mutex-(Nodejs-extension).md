@@ -16,7 +16,7 @@ var mutex = require("./app-mutex");
 
 ## API Reference
 
-### Create a mutex
+### `mutex.create()`
 
 ```js
 var mutex = require("./app-mutex");
@@ -26,24 +26,19 @@ var m = mutex.create("nw-Application");
 **Params**: Specify any name for this mutex as a string.
 **Return**: A number handler
 
-Each mutex is just a number that is handled in the extension itself; this is similar to how setTimeout and setInterval are handled.
+This creates a mutex using Microsoft's Win32 C++ (wrapper for CreateMutex). Each mutex is just a number that is handled in the extension itself; this is similar to how setTimeout and setInterval are handled.
 
 When the application closes, all mutexes will automatically close and get garbage collected so you do not necessarily need to destroy the mutexes. You should destroy them when you logically do not need them.
 
-### Get the name of the mutex
-
-```js
-mutex.getName(m);
-```
+### `mutex.getName(m)`
 
 **Params**: Handler that was gained by ```mutex.create```
 **Return**: String name of the mutex if it exists, otherwise, it will return null
 
-### Destroy a mutex
+This gets the name of a previously created mutex.
 
-```js
-mutex.destroy(m);
-```
+### `mutex.destroy(m);`
+
 **Params**: Handler that was gained by ```mutex.create```
 **Return**: nothing
 
