@@ -6,7 +6,7 @@ To build one of the following, you must do everything above it since it will be 
 2. [Build Lightpack C++ API](#2-build-lightpack-c-api)
 3. [Build Lightpack Directshow filter](#3-build-lightpack-nodejs-extension)
 4. [Build Lightpack Node.js extension](#4-build-lightpack-directshow-filter-windows)
-5. [Build Application mutex Node.js extension](5-build-application-mutex-nodejs-extension-windows)
+5. [Build Application mutex Node.js extension](#5-build-application-mutex-nodejs-extension-windows)
 6. [Build the Lightpack filter interface](#6-build-the-lightpack-filter-interface-windows)
 7. [Build the installer file](#7-build-the-installer-file)
 
