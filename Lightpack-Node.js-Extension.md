@@ -18,27 +18,43 @@ var lightpack = require("./lightpack");
 
 ### Overview
 
+You can connect to multiple Lightpack devices (usually has 10 LEDs per device) using this API. This extension is just a C++ wrapper for Node-webkit. Normal can be seen in the following example
+
+```js
+var lightpack = require("./lightpack");
+
+// Connect to device
+if (!lightpack.open()) {
+   console.log("Cannot connect to Lightpack!");
+} else {
+   console.log(lightpack.getCountLeds());   // Each device is 10 LEDs
+   lightpack.setBrightness(100);
+   lightpack.setColorsToAll(255, 0, 0);     // Red to all LEDs
+}
+```
+
 ### `lightpack.open();`
 
 - **Return**: true or false depending if it has connected
 
-### Reconnect to Device
+Connects to all Lightpack devices connected through USB. Need to make sure this works before trying other methods.
 
-`lightpack.tryToReopenDevice();`
+### `lightpack.tryToReopenDevice();`
 
 - **Return**: true or false depending if it has connected
 
-### Close Devices
+If connected or not, this will re-establish the connection to Lightpack devices.
 
-`lightpack.closeDevices();`
+### `lightpack.closeDevices();`
 
-### Set single color to 1 LED
+This will disconnect all Lightpack from this API.
+
+### lightpack.setColor(n, r, g, b);
 
 ```js
-lightpack.setColor(n, r, g, b);
+// Alternatively:
 lightpack.setColor(n, rgb);
 ```
-
 - **Params:** n - which LED (0->10 or more) to set the color
 - **Params:** r - red color (0->255)
 - **Params:** g - red color (0->255)
@@ -46,9 +62,9 @@ lightpack.setColor(n, rgb);
 - **Return:** true or false if it worked (or is connected)
 - **Params:** rgb - a combination of colors as a single number, you can specify it [here]()
 
-### Set multiple LEDs by multiple colors
+This will set a color to one LED.
 
-`lightpack.setColors(rgbArray)`
+### `lightpack.setColors(rgbArray)`
 
 - **Params:** rgbArray - an array of colors with the following format
   - rgb array: [r,b,g]
@@ -56,6 +72,8 @@ lightpack.setColor(n, rgb);
   - skip led: -1
 
 - **Return:** true or false if it worked (or is connected)
+
+This will set colors to multiple LEDs given a list of colors. Since this is slightly complicated to use, view the example below:
 
 #### Example
 
