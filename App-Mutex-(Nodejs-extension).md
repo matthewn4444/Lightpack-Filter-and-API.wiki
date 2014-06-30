@@ -13,3 +13,13 @@ var mutex = require("./app-mutex");
 ```
 
 ## API Reference
+
+### Create a mutex
+
+```js
+var mutex = require("./app-mutex");
+var m = mutex.create("nw-Application");
+```
+Each mutex is just a number that is handled in the extension itself; this is similar to how setTimeout and setInterval are handled.
+
+When the application closes, all mutexes will automatically close and get garbage collected so you do not necessarily need to destroy the mutexes. You should destroy them when you logically do not need them.
