@@ -75,9 +75,57 @@ lightpack.SetColorToAll(r, g, b);
 lightpack.SetColorToAll(rgb);
 ```
 
-- **Params:** n - which LED (0->10 or more) to set the color
 - **Params:** r - red color (0->255)
 - **Params:** g - red color (0->255)
 - **Params:** b - red color (0->255)
 - **Return:** true or false if it worked (or is connected)
 - **Params:** rgb - a combination of colors as a single number, you can specify it [here]()
+
+## Set Smoothing
+
+`lightpack.setSmooth(n)`
+
+- **Params**: n - smooth value (0->255)
+- **Return**: true or false if it worked (or is connected)
+
+## Set Gamma
+
+`lightpack.setGamma(n)`
+
+- **Params**: n - gamma value (0.01->10.0)
+- **Return**: true or false if it worked (or is connected)
+
+## Set Brightness
+
+`lightpack.setBrightness(n)`
+
+- **Params**: n - brightness value (0->100)
+- **Return**: true or false if it worked (or is connected)
+
+## Set Color Depth
+
+`lightpack.setColorDepth(n)`
+
+- **Params**: n - depth value (0->255)
+- **Return**: true or false if it worked (or is connected)
+
+## Set Refresh Delay
+
+`lightpack.setRefreshDelay(n)`
+
+- **Params**: n - delay value (0->255)
+- **Return**: true or false if it worked (or is connected)
+
+## Get Number of LEDs
+
+`lightpack.getCountLeds()`
+
+- **Return**: multiples of 10 if connected, 0 if not
+
+## Turn on
+
+`lightpack.turnOn();`
+
+## Turn off
+
+`lightpack.turnOff();
