@@ -22,6 +22,8 @@ _These settings will take in affect when the USB is plugged in_
 
 ## Positioning
 
+_These settings will take in affect when the USB is plugged in_
+
 ![Positions settings](http://i.imgur.com/PiNsgNT.png)
 
 1. Edit LEDs Positions: When you hover over an LED, it will make all the other LEDs grey color and the one you hover is red. The rectangles show where the colors will be averaged to send to the lights at the back of the television.
@@ -35,3 +37,12 @@ _These settings will take in affect when the USB is plugged in_
 5. Restore Defaults: reset the the sliders and LEDs to their default values
 
 ## Connection
+
+_These settings will only work when Media Player Classic or any other video player is running_
+
+![Connection Settings](http://i.imgur.com/hsi3dNb.png)
+
+1. Lightpack is (not) connected: this tells the user if the lights are connected to the interface
+
+2. Communication Port: Change the port to communicate to the media player (leave at default)
+
