@@ -51,3 +51,15 @@ There isn't a make file but I assume since the libraries are cross-platform, thi
 4. Run `nw-gyp build` to build the extension
 
 To use this in your project follow instructions [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Adding-Lightpack-API-to-your-Project#lightpack-nodejs-api)
+
+# 4. Build Lightpack Directshow filter (Windows)
+
+1. You must have Directshow installed on your computer, if not install it [here](http://www.microsoft.com/en-us/download/details.aspx?id=8279), the Windows SDK 7.1 installer
+2. Add Directshow to your environment variables with the key **DIRECTSHOW_HOME** on the folder **(SDK samples root)\DirectShow** in Program Files ![directshow](http://i.imgur.com/sV6Ptic.png)
+
+3. Open **Lightpack.sln** in Visual Studio 2013 from root folder of repo
+4. You must have Directshow and the environment variables set from step 2 or else this will not compile
+5. Change build to **Release**
+6. Build **Lightpack-filter** project and the **lightpack.ax** file should be in **<root>/Release**
+
+To use this in your project follow instructions [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Adding-Lightpack-API-to-your-Project#directshow-filter)
