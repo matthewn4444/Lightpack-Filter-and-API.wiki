@@ -19,7 +19,7 @@ Go [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building
 #Usage
 
 - [Setup Lightpack filter with Media Player Classic](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Setup-with-Media-Player-Classic)
-- How to use the Lightpack filter interface
+- [How to use the Lightpack filter interface](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Usage)
 - Updating the Lightpack filter interface
 
 # API Reference
