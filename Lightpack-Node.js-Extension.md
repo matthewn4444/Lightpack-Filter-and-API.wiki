@@ -49,7 +49,7 @@ If connected or not, this will re-establish the connection to Lightpack devices.
 
 This will disconnect all Lightpack from this API.
 
-### lightpack.setColor(n, r, g, b);
+### `lightpack.setColor(n, r, g, b);`
 
 ```js
 // Alternatively:
@@ -86,10 +86,10 @@ lightpack.setColors([
 ]);
 ```
 
-### Set Color to All LEDs
+### `lightpack.SetColorToAll(r, g, b);`
 
 ```js
-lightpack.SetColorToAll(r, g, b);
+// Alternatively:
 lightpack.SetColorToAll(rgb);
 ```
 
@@ -99,51 +99,53 @@ lightpack.SetColorToAll(rgb);
 - **Return:** true or false if it worked (or is connected)
 - **Params:** rgb - a combination of colors as a single number, you can specify it [here]()
 
-### Set Smoothing
+This sets a color to all the LEDs
 
-`lightpack.setSmooth(n)`
+### `lightpack.setSmooth(n)`
 
 - **Params**: n - smooth value (0->255)
 - **Return**: true or false if it worked (or is connected)
 
-### Set Gamma
+Set the transition smoothness where 0 is immediate and 255 is very slow. Usually 20-50 is a good range of quickness.
 
-`lightpack.setGamma(n)`
+### `lightpack.setGamma(n)`
 
 - **Params**: n - gamma value (0.01->10.0)
 - **Return**: true or false if it worked (or is connected)
 
-### Set Brightness
+Set the gamma of the lights. Default is usually 2.2. Less than 2.2 will make it more white and larger will make it more saturated.
 
-`lightpack.setBrightness(n)`
+### `lightpack.setBrightness(n)`
 
 - **Params**: n - brightness value (0->100)
 - **Return**: true or false if it worked (or is connected)
 
-### Set Color Depth
+Set the brightness of the lights where 0 is off and 100 is the brightest.
 
-`lightpack.setColorDepth(n)`
+### `lightpack.setColorDepth(n)`
 
 - **Params**: n - depth value (0->255)
 - **Return**: true or false if it worked (or is connected)
 
-### Set Refresh Delay
+Sets the color depth.
 
-`lightpack.setRefreshDelay(n)`
+### `lightpack.setRefreshDelay(n)`
 
 - **Params**: n - delay value (0->255)
 - **Return**: true or false if it worked (or is connected)
 
-### Get Number of LEDs
+Sets the refresh delay. Default is 0.
 
-`lightpack.getCountLeds()`
+### `lightpack.getCountLeds()`
 
 - **Return**: multiples of 10 if connected, 0 if not
 
-### Turn on
+Returns the number of LEDs this API is connected to.
 
-`lightpack.turnOn();`
+### `lightpack.turnOn();`
 
-### Turn off
+Turns on the LEDs.
 
-`lightpack.turnOff();
+### `lightpack.turnOff();
+
+Turns off the LEDs.
