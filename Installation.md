@@ -14,6 +14,7 @@
 
 2. Extract the package to a folder
 
-![Extracting folder](http://i.imgur.com/vvGvZEv)
+![Extracting pointer](http://i.imgur.com/vvGvZEv)
+
 
 3. Run 
