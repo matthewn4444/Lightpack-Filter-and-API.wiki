@@ -16,9 +16,9 @@ var lightpack = require("./lightpack");
 
 ## API Reference
 
-### Connect to Device
+### Overview
 
-`lightpack.open();`
+### lightpack.open();
 
 - **Return**: true or false depending if it has connected
 
