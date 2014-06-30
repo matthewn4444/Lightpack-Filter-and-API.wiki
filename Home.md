@@ -1,6 +1,6 @@
 Welcome to the wiki. It has information how to use and compile both the API and Directshow filter.
 
-#Install
+#Installation
 
 Choose either installation or unzip the package anywhere on your computer
 
