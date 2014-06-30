@@ -68,7 +68,7 @@ lightpack.setColors([
 ]);
 ```
 
-## Set Color to All LEDs
+### Set Color to All LEDs
 
 ```js
 lightpack.SetColorToAll(r, g, b);
@@ -81,51 +81,51 @@ lightpack.SetColorToAll(rgb);
 - **Return:** true or false if it worked (or is connected)
 - **Params:** rgb - a combination of colors as a single number, you can specify it [here]()
 
-## Set Smoothing
+### Set Smoothing
 
 `lightpack.setSmooth(n)`
 
 - **Params**: n - smooth value (0->255)
 - **Return**: true or false if it worked (or is connected)
 
-## Set Gamma
+### Set Gamma
 
 `lightpack.setGamma(n)`
 
 - **Params**: n - gamma value (0.01->10.0)
 - **Return**: true or false if it worked (or is connected)
 
-## Set Brightness
+### Set Brightness
 
 `lightpack.setBrightness(n)`
 
 - **Params**: n - brightness value (0->100)
 - **Return**: true or false if it worked (or is connected)
 
-## Set Color Depth
+### Set Color Depth
 
 `lightpack.setColorDepth(n)`
 
 - **Params**: n - depth value (0->255)
 - **Return**: true or false if it worked (or is connected)
 
-## Set Refresh Delay
+### Set Refresh Delay
 
 `lightpack.setRefreshDelay(n)`
 
 - **Params**: n - delay value (0->255)
 - **Return**: true or false if it worked (or is connected)
 
-## Get Number of LEDs
+### Get Number of LEDs
 
 `lightpack.getCountLeds()`
 
 - **Return**: multiples of 10 if connected, 0 if not
 
-## Turn on
+### Turn on
 
 `lightpack.turnOn();`
 
-## Turn off
+### Turn off
 
 `lightpack.turnOff();
