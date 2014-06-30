@@ -55,6 +55,7 @@ lightpack.setColor(n, rgb);
 - rgb array: [r,b,g]
 - single rgb value: rgb
 - skip led: -1
+**Return:** true or false if it worked (or is connected)
 
 #### Example
 
