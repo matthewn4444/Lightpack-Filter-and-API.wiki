@@ -20,13 +20,13 @@ var lightpack = require("./lightpack");
 
 `lightpack.open();`
 
-**Return**: true or false depending if it has connected
+- **Return**: true or false depending if it has connected
 
 ### Reconnect to Device
 
 `lightpack.tryToReopenDevice();`
 
-**Return**: true or false depending if it has connected
+- **Return**: true or false depending if it has connected
 
 ### Close Devices
 
@@ -39,28 +39,23 @@ lightpack.setColor(n, r, g, b);
 lightpack.setColor(n, rgb);
 ```
 
-**Params:** n - which LED (0->10 or more) to set the color
-
-**Params:** r - red color (0->255)
-
-**Params:** g - red color (0->255)
-
-**Params:** b - red color (0->255)
-
-**Return:** true or false if it worked (or is connected)
-
-**Params:** rgb - a combination of colors as a single number, you can specify it [here]()
+- **Params:** n - which LED (0->10 or more) to set the color
+- **Params:** r - red color (0->255)
+- **Params:** g - red color (0->255)
+- **Params:** b - red color (0->255)
+- **Return:** true or false if it worked (or is connected)
+- **Params:** rgb - a combination of colors as a single number, you can specify it [here]()
 
 ### Set multiple LEDs by multiple colors
 
 `lightpack.setColors(rgbArray)`
 
-**Params:** rgbArray - an array of colors with the following format
-- rgb array: [r,b,g]
-- single rgb value: rgb
-- skip led: -1
+- **Params:** rgbArray - an array of colors with the following format
+  - rgb array: [r,b,g]
+  - single rgb value: rgb
+  - skip led: -1
 
-**Return:** true or false if it worked (or is connected)
+- **Return:** true or false if it worked (or is connected)
 
 #### Example
 
