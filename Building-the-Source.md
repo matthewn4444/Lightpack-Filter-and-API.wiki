@@ -14,7 +14,9 @@ To build one of the following, you must do everything above it since it will be 
 
 Download Git and clone the repo
 
-```git clone git@github.com:matthewn4444/Lightpack-Filter-and-API.git```
+```git
+clone git@github.com:matthewn4444/Lightpack-Filter-and-API.git
+```
 
 ## 2. Build Lightpack C++ API
 
