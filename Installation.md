@@ -36,3 +36,10 @@
 
 ##From package
 
+1. Go to the folder you placed your files
+
+2. Run **uninstallFilter.bat** with admin rights to uninstall the filter ![uninstall filter](http://i.imgur.com/bFlt69k.png)
+
+3. Delete the folder
+
+4. Done
