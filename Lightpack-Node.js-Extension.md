@@ -16,3 +16,6 @@ var lightpack = require("./lightpack");
 
 ## API Reference
 
+### Connect to Device
+
+`lightpack.open();`
