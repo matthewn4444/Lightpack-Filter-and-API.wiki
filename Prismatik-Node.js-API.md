@@ -52,6 +52,8 @@ prismatik.connect(function(isConnected) {
 - [prismatik.getAPIStatus(fn)]()
 - [prismatik.setProfile(name, fn)]()
 - [prismatik.setGamma(n, fn)]()
+- [prismatik.setSmooth(n, fn)]()
+- [prismatik.setBrightness(n, fn)]()
 
 ### `prismatik.connect(fn, opts)`
 
@@ -62,7 +64,7 @@ prismatik.connect(function(isConnected) {
    - _apikey_: if Prismatik specifies for an API key, then you have to match it
 - **Callback:** first argument is if socket has successfully connected to Prismatik
 
-Connects to Prismatik with the options specified. If no options specified, it will use the defaults. The callback is triggered after connection or timeout with the first argument as a boolean to see if it connected or not. This does not mean that Lightpack has connected. Normally you [lock]() after calling this.
+Connects to Prismatik with the options specified. If no options specified, it will use the defaults. The callback is triggered after connection or timeout with the first argument as a boolean to see if it connected or not. This does not mean that Lightpack has connected. Normally you [lock]() after calling this or else no other commands will work.
 
 ### `prismatik.getCountLeds(fn)`
 
@@ -107,4 +109,14 @@ Changes the current profile set in Prismatik.
 ### `prismatik.setGamma(n, fn)`
 
 - **Params:** n - set the gamma value from 0.01 to 10.0 (default is 2.2)
+- **Callback:** first argument is either true or false if it worked or not
+
+### `prismatik.setSmooth(n, fn)`
+
+- **Params:** n - set the smooth value from 0 to 255
+- **Callback:** first argument is either true or false if it worked or not
+
+### `prismatik.setBrightness(n, fn)`
+
+- **Params:** n - set the brightness value from 0 to 100
 - **Callback:** first argument is either true or false if it worked or not
