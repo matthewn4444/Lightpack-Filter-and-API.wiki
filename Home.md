@@ -33,6 +33,7 @@ Go [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building
 
 #Build
 
+0. Getting the Source
 1. Build Lightpack C++ API
 2. Build Lightpack Directshow filter 
 3. Build Lightpack Node.js extension
