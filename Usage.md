@@ -2,6 +2,16 @@
 
 Make sure you setup Media Player Classic (go [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Setup-with-Media-Player-Classic))
 
+# Accessing the Application
+
+This application will automatically open when a media player with the Lightpack filter is opened (for example [MPC](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Setup-with-Media-Player-Classic)). At this point the application will be minimized to the tray.
+
+![tray](http://i.imgur.com/MYC5H9Q.png)
+
+To open the application, you can click the icon. To close it, you can right-click it and close the application. 
+
+While the video player is running, closing the interface will minimize the application back to the tray. However if the video player is closed, the application will close as well (as long as it is in the tray).
+
 # Using the Interface
 
 ## Lights
