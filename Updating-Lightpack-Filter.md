@@ -8,6 +8,8 @@ When you choose to update, it will download the update, close the video player a
 
 ![DOwnload update](http://i.imgur.com/6BtobMT.png)
 
+**_Notice that after the downloading the update, it WILL close the application and video player_**
+
 ### Troubleshooting
 
 - If the application does not download new update, it is possible that the setup file is broken on Github. Just download the new installer/package and set it up.
