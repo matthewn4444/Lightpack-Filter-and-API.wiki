@@ -52,7 +52,7 @@ prismatik.connect(function(isConnected) {
 - **Params:** _[optional]_ opts - object with any of the following keys
    - _host_: specifies which host to connect to Prismatik (default is localhost, 127.0.0.1)
    - _port_: port specified in Prismatik application (default is 3636)
-   - _apikey_: if Prismatik specifies for an API key (in the application), then you have to match it
+   - _apikey_: if Prismatik specifies for an API key, then you have to match it
 - **Callback:** first argument is if socket has successfully connected to Prismatik
 
 Connects to Prismatik with the options specified. If no options specified, it will use the defaults. The callback is triggered after connection or timeout with the first argument as a boolean to see if it connected or not. This does not mean that Lightpack has connected. Normally you lock after calling this.
