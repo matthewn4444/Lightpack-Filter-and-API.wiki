@@ -16,5 +16,4 @@
 
 ![Extracting pointer](http://i.imgur.com/vvGvZEv.png)
 
-
 3. Run 
