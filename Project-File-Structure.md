@@ -35,3 +35,12 @@ Once all the projects are built, this folder will appear and be populated with f
 - **lightpack-filter.zip**: the release package of lightpack filter
 - **setup.iss**: the Inno setup file to build **setup.exe**
 - **nw.exe**: able to run the application
+
+## include
+
+- **Lightpack.h**: the header file to include when using Lightpack C++ API
+
+## lib
+
+- **lightpack.lib**: the Lightpack C++ API library file (for Windows), Release build
+- **lightpackd.lib**: the Lightpack C++ API library file (for Windows), Debug build
