@@ -32,14 +32,13 @@ When the application closes, all mutexes will automatically close and get garbag
 
 ### `mutex.getName(m)`
 
-**Params**: Handler that was gained by ```mutex.create```
-**Return**: String name of the mutex if it exists, otherwise, it will return null
+- **Params**: Handler that was gained by ```mutex.create```
+- **Return**: String name of the mutex if it exists, otherwise, it will return null
 
 This gets the name of a previously created mutex.
 
 ### `mutex.destroy(m);`
 
-**Params**: Handler that was gained by ```mutex.create```
-**Return**: nothing
+- **Params**: Handler that was gained by ```mutex.create```
 
 Destroys a mutex if exists. If it doesn't exist, nothing happens. You are not required to destroy the mutex before the application closes because it will automatically do it by itself.
