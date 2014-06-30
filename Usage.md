@@ -56,3 +56,9 @@ _These settings will only work when Media Player Classic or any other video play
 
 2. Communication Port: Change the port to communicate to the media player (leave at default)
 
+## Compatibility
+
+- [Media Player Classic](http://mpc-hc.org/)
+- [madVR](http://www.madvr.com/)
+- [SVP](http://www.svp-team.com/)
+- [Lav Filters](https://code.google.com/p/lavfilters/)
