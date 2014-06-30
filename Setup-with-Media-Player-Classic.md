@@ -1,6 +1,6 @@
 # Pre-Setup
 
-1. Make sure you have Media Player Classic (make sure 32bit), download it [here](http://mpc-hc.org/)
+1. Make sure you have Media Player Classic (make sure it is 32bit), download it [here](http://mpc-hc.org/)
 
 2. Install Lightpack filter either installation or package extraction ([here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Installation))
 
