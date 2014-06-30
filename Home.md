@@ -18,7 +18,7 @@ Go [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building
 
 #Usage
 
-- Setup Lightpack filter with Media Player Classic
+- [Setup Lightpack filter with Media Player Classic](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Setup-with-Media-Player-Classic)
 - Setup Lightpack filter with PotPlayer
 - How to use the Lightpack filter interface
 - Updating the Lightpack filter interface
