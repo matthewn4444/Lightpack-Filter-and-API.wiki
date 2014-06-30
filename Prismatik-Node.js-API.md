@@ -8,4 +8,6 @@ This should be cross-platform (using only Node.js methods).
 
 To add this to your project, you need **prismatik-client.js** to your project and you need to reference it as usual with require.
 
-`var prismatik = require("./prismatik-client");`
+```js
+var prismatik = require("./prismatik-client");
+```
