@@ -2,6 +2,8 @@ This is the cross-platform C++ API to speak to Lightpack either directly or thro
 
 # Contents
 
+- Lightpack Macros
+- Lightpack Namespace
 - LedBase
    - [size_t getCountLeds()]()
    - [RESULT setColor(int n, int r, int g, int b)]()
@@ -37,6 +39,41 @@ To add this to your project, you need to [compile the API](https://github.com/ma
 TODO
 
 # API Reference
+
+## Lightpack Macros
+
+### `#define MAKE_RGB(r,g,b)`
+
+- **Params**: r - red value
+- **Params**: g - green value
+- **Params**: b - blue value
+
+```cpp
+// Code snippet
+((Lightpack::RGBCOLOR)(unsigned char)(r)|((unsigned char)(g)<<8)|((unsigned char)(b)<<16))
+```
+
+### `#define GET_RED(n)`
+
+- **Params**: n - a [RGBCOLOR]() value, gets the red part
+
+## Lightpack Namespace
+
+### `typedef int RGBCOLOR`
+
+Compresses RGB data (each 8bit) into one 32bit integer. Use MAKE_RGB macro
+
+### `static const unsigned int DefaultBrightness`
+
+Value = 100
+
+### `static const unsigned int DefaultSmooth`
+
+Value = 255
+
+### `static const double DefaultGamma`
+
+Value = 2.2
 
 ## LedBase
 
