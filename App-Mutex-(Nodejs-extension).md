@@ -1,6 +1,6 @@
 This project is a small Node.js extension that utilizes Window's Mutexes namely, [CreateMutex](http://msdn.microsoft.com/en-ca/library/windows/desktop/ms686927%28v=vs.85%29.aspx). This is used to detect whether the Node-webkit [application is running or not](http://stackoverflow.com/questions/800730/c-c-how-to-tell-if-a-program-is-already-running). This was used for Inno Setup to make sure that all applications were closed before setup runs.
 
-Note that this only compatible with **Windows and Node-webkit applications.**
+Note that this is only compatible with **Windows and Node-webkit applications.**
 
 ## Compile
 
