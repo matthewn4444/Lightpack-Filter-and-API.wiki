@@ -14,7 +14,7 @@ This is the cross-platform C++ API to speak to Lightpack either directly or thro
     - [inline int area()](#inline-int-area)
   - [Led Class](#led-class)
     - [Led()](#led)
-    - []
+    - [Led(int id, Rect rect, bool enabled = true)](#ledint-id-rect-rect-bool-enabled--true)
   - [RESULT (Enum)](#result-enum)
 
 # Add to Project
@@ -92,7 +92,7 @@ Default Constructor
 
 - **Params**: id - id of LED (usually the position of the LED + 1)
 - **Params**: rect - rectangle space for each LED
-- **Params**: enabled - specifies if this LED is enabled
+- **Params**: _[optional]_ enabled - specifies if this LED is enabled
 
 ### RESULT (Enum)
 
