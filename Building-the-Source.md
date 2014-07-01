@@ -76,7 +76,7 @@ This uses `CreateMutex("Name")` (documentation [here](http://msdn.microsoft.com/
 6. Change the Build to **Release**
 7. Build the project and **app-mutex.node** will be in **<root>/Release**
 
-To use this in your project follow instructions [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Lightpack-Node.js-Extension)
+To use this in your project follow instructions [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/App-Mutex-%28Nodejs-extension%29)
 
 ## 6. Build the Lightpack filter interface (Windows)
 
