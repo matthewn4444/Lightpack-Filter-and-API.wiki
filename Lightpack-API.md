@@ -185,6 +185,19 @@ Turns off the LEDs.
 
 ## LedDevice
 
+This class inherits [LedBase](#ledbase-class), all its functions are also avaiable
+
+### `LedDevice()`
+
+Default Constructor
+
+### `bool open()`
+
+- **Return**: whether the device connected to the API or not
+
+Connects the API to the devices. This is needed to run any other methods of this class.
+
+
 
 ## PrismatikClient
 
