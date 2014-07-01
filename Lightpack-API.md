@@ -8,6 +8,9 @@ This is the cross-platform C++ API to speak to Lightpack either directly or thro
    - [#define GET_GREEN(n)]()
    - [#define GET_BLUE(n)]()
 - Lightpack Namespace
+   - [static const unsigned int DefaultBrightness]()
+   - [static const unsigned int DefaultSmooth]()
+   - [static const double DefaultGamma]()
 - LedBase
    - [size_t getCountLeds()]()
    - [RESULT setColor(int n, int r, int g, int b)]()
