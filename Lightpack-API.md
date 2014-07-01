@@ -204,7 +204,7 @@ Turns off the LEDs.
 
 ## LedDevice
 
-This class inherits [LedBase](#ledbase), all its functions are also avaiable
+This class inherits [LedBase](#ledbase), all its functions are also available
 
 ### `static const unsigned int LedsPerDevice`
 
@@ -243,6 +243,8 @@ Disconnects this API to the devices.
 - **Return**: whether this call worked, if false, device has disconnected
 
 ## PrismatikClient
+
+This class inherits [LedBase](#ledbase), all its functions are also available
 
 ### `STATUS (Enum)`
 
