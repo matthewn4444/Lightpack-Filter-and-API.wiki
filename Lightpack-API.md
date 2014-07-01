@@ -22,14 +22,15 @@ TODO
 # API Reference
 
 - Lightpack Macros
-   - [#define MAKE_RGB(r,g,b)]()
-   - [#define GET_RED(n)]()
-   - [#define GET_GREEN(n)]()
-   - [#define GET_BLUE(n)]()
+   - [#define MAKE_RGB(r,g,b)](#define-make_rgbrgb)
+   - [#define GET_RED(n)](#define-get_redn)
+   - [#define GET_GREEN(n)](#define-get_greenn)
+   - [#define GET_BLUE(n)](#define-get_bluen)
 - Lightpack Namespace
-   - [static const unsigned int DefaultBrightness]()
-   - [static const unsigned int DefaultSmooth]()
-   - [static const double DefaultGamma]()
+   - [typedef int RGBCOLOR](#typedef-int-rgbcolor)
+   - [static const unsigned int DefaultBrightness](#static-const-unsigned-int-defaultbrightness)
+   - [static const unsigned int DefaultSmooth](#static-const-unsigned-int-defaultsmooth)
+   - [static const double DefaultGamma](#static-const-double-defaultgamma)
 - LedBase
    - [size_t getCountLeds()]()
    - [RESULT setColor(int n, int r, int g, int b)]()
