@@ -148,17 +148,17 @@ Sets a color to all LEDs.
 
 ### `RESULT setGamma(double value)`
 
-- **Params:** value - gamma value
+- **Params:** value - gamma value [0.01, 10.0], default is 2.2
 - **Return:** [RESULT](#result-enum)
 
 ### `RESULT setBrightness(int value)`
 
-- **Params:** value - brightness value
+- **Params:** value - brightness value [0-100]
 - **Return:** [RESULT](#result-enum)
 
 ### `RESULT setSmooth(int value)`
 
-- **Params:** value - smooth value
+- **Params:** value - smooth value [0-100]
 - **Return:** [RESULT](#result-enum)
 
 ### `RESULT turnOn()`
