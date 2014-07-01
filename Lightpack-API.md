@@ -45,6 +45,13 @@ TODO
    - [RESULT turnOn()](#result-turnon)
    - [RESULT turnOff()](#result-turnoff)
 - LedDevice (Lightpack device class)
+   - [static const unsigned int LedsPerDevice](#static-const-unsigned-int-ledsperdevice)
+   - [LedDevice()](#leddevice-1)
+   - [bool open()](#bool-open)
+   - [bool tryToReopenDevice()](#bool-trytoreopendevice)
+   - [void closeDevices()](#void-closedevices)
+   - [bool setColorDepth(int value)](#bool-setcolordepthint-value)
+   - [bool setRefreshDelay(int value)](#bool-setrefreshdelayint-value)
 - PrismatikClient
 - Other Classes
   - [Rect Class](#rect-class)
