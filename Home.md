@@ -25,8 +25,8 @@ Go [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building
 # API Reference
 
 - [Project File Structure](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Project-File-Structure)
-- C++ API (Lightpack device)
-- C++ API (Prismatik)
+- [C++ API (Lightpack device)](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Lightpack-API#leddevice)
+- [C++ API (Prismatik)](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Lightpack-API#prismatikclient)
 - [Lightpack Node.js extension](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Lightpack-Node.js-Extension)
 - [Application Mutex Node.js extension](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/App-Mutex-%28Nodejs-extension%29)
 - [Prismatik Node.js API](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Prismatik-Node.js-API)
