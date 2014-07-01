@@ -25,7 +25,7 @@ Download Git and clone the repo
 3. Build project **LightpackAPI**
 4. [Optional] you can build the **Test** project to test that Lightpack works (after plugging the USB in)
 
-To use this in your project follow instructions [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Adding-Lightpack-API-to-your-Project#windows)
+To use this in your project follow instructions [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Lightpack-API#add-to-project)
 
 ### Mac & Linux
 
