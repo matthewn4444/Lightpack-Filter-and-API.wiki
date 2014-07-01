@@ -6,7 +6,7 @@ Note that this is only compatible with **Windows**.
 
 Instructions for compiling this project is [here](#4-build-lightpack-directshow-filter-windows).
 
-Add to Project
+# Add to Project
 
 To add this to project, you will need to have Directshow on your computer and the includes and libs are correctly included in the project. 
 
