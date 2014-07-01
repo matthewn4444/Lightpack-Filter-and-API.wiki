@@ -8,9 +8,9 @@ This is the cross-platform C++ API to speak to Lightpack either directly or thro
 - LedDevice (Lightpack device class)
 - PrismatikClient
 - Other Classes
-  - Rect
-  - Led
-  - [RESULT](#result)
+  - Rect Class
+  - Led Class
+  - [RESULT (Enum)](#result-enum)
 
 # Add to Project
 
@@ -47,7 +47,7 @@ This is a base class for Lightpack device Class and PrismatikClient. You can inh
 - **Params:** r - red color (0->255)
 - **Params:** g - red color (0->255)
 - **Params:** b - red color (0->255)
-- **Return:** one of the items in RESULT
+- **Return:** [RESULT](#result-enum)
 
 Sets a color of one LED.
 
