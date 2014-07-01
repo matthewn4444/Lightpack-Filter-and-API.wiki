@@ -3,6 +3,10 @@ This is the cross-platform C++ API to speak to Lightpack either directly or thro
 # Contents
 
 - Lightpack Macros
+   - [#define MAKE_RGB(r,g,b)]()
+   - [#define GET_RED(n)]()
+   - [#define GET_GREEN(n)]()
+   - [#define GET_BLUE(n)]()
 - Lightpack Namespace
 - LedBase
    - [size_t getCountLeds()]()
@@ -55,7 +59,15 @@ TODO
 
 ### `#define GET_RED(n)`
 
-- **Params**: n - a [RGBCOLOR]() value, gets the red part
+- **Params**: n - a [RGBCOLOR](#typedef-int-rgbcolor) value, gets the red part
+
+### `#define GET_GREEN(n)`
+
+- **Params**: n - a [RGBCOLOR](#typedef-int-rgbcolor) value, gets the green part
+
+### `#define GET_BLUE(n)`
+
+- **Params**: n - a [RGBCOLOR](#typedef-int-rgbcolor) value, gets the blue part
 
 ## Lightpack Namespace
 
