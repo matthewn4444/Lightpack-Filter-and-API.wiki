@@ -29,7 +29,7 @@ Go [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building
 - C++ API (Prismatik)
 - [Lightpack Node.js extension](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Lightpack-Node.js-Extension)
 - [Application Mutex Node.js extension](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/App-Mutex-%28Nodejs-extension%29)
-- [Prismatik Node.js API](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Lightpack-Prismatik-API)
+- [Prismatik Node.js API](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Prismatik-Node.js-API)
 
 #Building the Source
 
