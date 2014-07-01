@@ -77,7 +77,7 @@ Connects to Prismatik with the options specified. If no options specified, it wi
 
 - **Callback:** fn - first argument is either true or false if it worked or not
 
-Disconnects the socket from Prismatik. This will also run unlock.
+Disconnects the socket from Prismatik. This will also run [unlock](#prismatikunlockfn).
 
 ### `prismatik.getCountLeds(fn)`
 
