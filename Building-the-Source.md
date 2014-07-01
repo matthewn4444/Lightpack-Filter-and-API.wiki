@@ -50,7 +50,7 @@ There isn't a make file but I assume since the libraries are cross-platform, thi
 3. You should have a MakeFile, you will need to add dependencies to Lightpack C++ API (TODO)
 4. Run `nw-gyp build` to build the extension
 
-To use this in your project follow instructions [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Adding-Lightpack-API-to-your-Project#lightpack-nodejs-api)
+To use this in your project follow instructions [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Lightpack-Node.js-Extension)
 
 # 4. Build Lightpack Directshow filter (Windows)
 
