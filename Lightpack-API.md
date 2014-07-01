@@ -10,7 +10,7 @@ This is the cross-platform C++ API to speak to Lightpack either directly or thro
 - Other Classes
   - [Rect Class](#rect-class)
     - [Rect()](#rect)
-    - [Rect(int x, int y, int width, int height)]()
+    - [Rect(int x, int y, int width, int height)](#rectint-x-int-y-int-width-int-height)
     - [inline int area()]()
   - [Led Class](#led-class)
   - [RESULT (Enum)](#result-enum)
