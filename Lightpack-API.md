@@ -10,7 +10,7 @@ This is the cross-platform C++ API to speak to Lightpack either directly or thro
 - Other Classes
   - Rect
   - Led
-  - RESULT
+  - [RESULT](#result)
 
 # Add to Project
 
@@ -62,7 +62,7 @@ Sets a color of one LED.
 
 ### Led Class
 
-### RESULT
+### RESULT (Enum)
 
 - OK
 - FAIL
