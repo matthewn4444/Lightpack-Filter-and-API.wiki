@@ -72,6 +72,12 @@ prismatik.connect(function(isConnected) {
 
 Connects to Prismatik with the options specified. If no options specified, it will use the defaults. The callback is triggered after connection or timeout with the first argument as a boolean to see if it connected or not. This does not mean that Lightpack has connected. Normally you [lock](#prismatiklockfn) after calling this or else no other commands will work.
 
+### `prismatik.disconnect(fn)`
+
+- **Callback:** fn - first argument is either true or false if it worked or not
+
+Disconnects the socket from Prismatik. This will also run unlock.
+
 ### `prismatik.getCountLeds(fn)`
 
 - **Params:** fn - callback function
