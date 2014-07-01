@@ -185,7 +185,13 @@ Turns off the LEDs.
 
 ## LedDevice
 
-This class inherits [LedBase](#ledbase-class), all its functions are also avaiable
+This class inherits [LedBase](#ledbase), all its functions are also avaiable
+
+### `static const unsigned int LedsPerDevice`
+
+Value = 10;
+
+10 LEDs per device.
 
 ### `LedDevice()`
 
@@ -196,6 +202,27 @@ Default Constructor
 - **Return**: whether the device connected to the API or not
 
 Connects the API to the devices. This is needed to run any other methods of this class.
+
+### `bool tryToReopenDevice()`
+
+- **Return**: whether the device connected to the API or not
+
+Reconnects the API to the devices.
+
+### `void closeDevices()`
+
+Disconnects this API to the devices.
+
+### `bool setColorDepth(int value)`
+
+- **Params**: value - depth value
+- **Return**: whether this call worked, if false, device has disconnected
+
+### `bool setRefreshDelay(int value)`
+
+- **Params**: value - refresh value, default is 0
+- **Return**: whether this call worked, if false, device has disconnected
+
 
 
 
