@@ -75,7 +75,7 @@ TODO
 
 ### `typedef int RGBCOLOR`
 
-Compresses RGB data (each 8bit) into one 32bit integer. Use MAKE_RGB macro
+Compresses RGB data (each 8bit) into one 32bit integer. Use MAKE_RGB macro, go [here](#define-make_rgbrgb)
 
 ### `static const unsigned int DefaultBrightness`
 
@@ -106,6 +106,72 @@ This is a base class for Lightpack device Class and PrismatikClient. You can inh
 - **Return:** [RESULT](#result-enum)
 
 Sets a color of one LED.
+
+### `RESULT setColor(int n, RGBCOLOR color)`
+
+- **Params:** n - which LED (0->10 or more) to set the color
+- **Params:** [RGBCOLOR](#typedef-int-rgbcolor)
+- **Return:** [RESULT](#result-enum)
+
+Sets a color of one LED.
+
+### `RESULT setColors(std::vector<RGBCOLOR>& colors)`
+
+- **Params:** colors - List of [RGBCOLOR](#typedef-int-rgbcolor) colors
+- **Return:** [RESULT](#result-enum)
+
+Sets colors with an array.
+
+### `RESULT setColors(const RGBCOLOR* colors, size_t length)`
+
+- **Params:** colors - List of [RGBCOLOR](#typedef-int-rgbcolor) colors
+- **Params:** length - number of items in array
+- **Return:** [RESULT](#result-enum)
+
+Sets colors with an array.
+
+### `RESULT setColorToAll(int red, int green, int blue)`
+
+- **Params:** red - red color (0->255)
+- **Params:** green - red color (0->255)
+- **Params:** blue - red color (0->255)
+- **Return:** [RESULT](#result-enum)
+
+Sets a color to all LEDs.
+
+### `RESULT setColorToAll(RGBCOLOR color)`
+
+- **Params:** [RGBCOLOR](#typedef-int-rgbcolor)
+- **Return:** [RESULT](#result-enum)
+
+Sets a color to all LEDs.
+
+### `RESULT setGamma(double value)`
+
+- **Params:** value - gamma value
+- **Return:** [RESULT](#result-enum)
+
+### `RESULT setBrightness(int value)`
+
+- **Params:** value - brightness value
+- **Return:** [RESULT](#result-enum)
+
+### `RESULT setSmooth(int value)`
+
+- **Params:** value - smooth value
+- **Return:** [RESULT](#result-enum)
+
+### `RESULT turnOn()`
+
+- **Return:** [RESULT](#result-enum)
+
+Turns on the LEDs.
+
+### `RESULT turnOff()`
+
+- **Return:** [RESULT](#result-enum)
+
+Turns off the LEDs.
 
 ## LedDevice
 
