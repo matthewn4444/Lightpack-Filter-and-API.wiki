@@ -53,6 +53,18 @@ TODO
    - [bool setColorDepth(int value)](#bool-setcolordepthint-value)
    - [bool setRefreshDelay(int value)](#bool-setrefreshdelayint-value)
 - PrismatikClient
+   - [STATUS (Enum)](#status-enum)
+   - [PrismatikClient()](#prismatikclient-1)
+   - [std::vector<std::string> getProfiles()](#stdvectorstdstring-getprofiles)
+   - [std::string getProfile()](#stdstring-getprofile)
+   - [STATUS getStatus()](#status-getstatus)
+   - [RESULT connect(const std::string& host, unsigned int port, const std::vector<int>& ledMap, const std::string& apikey = "")](#result-connectconst-stdstring-host-unsigned-int-port-const-stdvectorint-ledmap-const-stdstring-apikey--)
+   - [RESULT setProfile(std::string profile)](#result-setprofilestdstring-profile)
+   - [RESULT lock()](#result-lock)
+   - [RESULT unlock()](#result-unlock)
+   - [void disconnect()](#void-disconnect)
+   - [bool loadLedInformation(std::string profileName)](#bool-loadledinformationstdstring-profilename)
+   - [inline const Led& getLedInfo(int i)](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Lightpack-API#inline-const-led-getledinfoint-i)
 - Other Classes
   - [Rect Class](#rect-class)
     - [Rect()](#rect)
