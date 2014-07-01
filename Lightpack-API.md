@@ -9,7 +9,7 @@ This is the cross-platform C++ API to speak to Lightpack either directly or thro
 - PrismatikClient
 - Other Classes
   - Rect Class
-  - Led Class
+  - [Led Class](#led-class)
   - [RESULT (Enum)](#result-enum)
 
 # Add to Project
