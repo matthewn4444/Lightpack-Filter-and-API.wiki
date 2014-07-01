@@ -3,11 +3,12 @@ This is the cross-platform C++ API to speak to Lightpack either directly or thro
 # Contents
 
 - LedBase
-- Lightpack Device
-- Prismatik
+- LedDevice (Lightpack device class)
+- PrismatikClient
 - Other Classes
   - Rect
   - Led
+  - RESULT
 
 # Add to Project
 
@@ -32,10 +33,23 @@ TODO
 
 ## LedBase
 
-This is a base class 
+This is a base class for Lightpack device Class and PrismatikClient. You can inherit this class and implement the virtual members to be used in the API.
 
-## Lightpack Device
+### `virtual size_t getCountLeds()`
+
+- **Return**: number of LEDs connected to the API
+
+### `virtual RESULT setColor(int n, int red, int green, int blue)`
+
+- **Params:** n - which LED (0->10 or more) to set the color
+- **Params:** red - red color (0->255)
+- **Params:** green - red color (0->255)
+- **Params:** blue - red color (0->255)
+- **Return:** one of the items in RESULT
+
+Sets a color of one LED.
+
+## LedDevice
 
 
-
-## Prismatik
+## PrismatikClient
