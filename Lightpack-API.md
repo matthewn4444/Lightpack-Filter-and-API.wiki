@@ -300,13 +300,13 @@ Connects to via sockets to Prismatik. It will fail when something else is connec
 
 - **Return:** [RESULT](#result-enum)
 
-After [connecting](), you should lock so you can use any methods in this class.
+After [connecting](#result-connectconst-stdstring-host-unsigned-int-port-const-stdvectorint-ledmap-const-stdstring-apikey--), you should lock so you can use any methods in this class.
 
 ### `RESULT unlock()`
 
 - **Return:** [RESULT](#result-enum)
 
-You can unlock from Prismatik. You don't need to use this to [disconnect](), disconnect will unlock.
+You can unlock from Prismatik. You don't need to use this to [disconnect](#void-disconnect), disconnect will unlock.
 
 ### `void disconnect()`
 
@@ -317,14 +317,14 @@ Disconnects from Prismatik. This will also unlock. You don't need to do this whe
 - **Params**: profile - change Prismatik's current profile if it exists
 - **Return:** true or false whether it was able to read the settings.ini file
 
-This will load all the LED information from the settings.ini file from your home directory. Later you can use [getLedInfo]() to get information about each LED.
+This will load all the LED information from the settings.ini file from your home directory. Later you can use [getLedInfo](#inline-const-led-getledinfoint-i) to get information about each LED.
 
 ### `inline const Led& getLedInfo(int i)`
 
 - **Params**: i - get information about a specific LED
 - **Return:** [Led](#led-class)
 
-Gets the information about a specific LED, you need to run [loadLedInformation]() before calling this.
+Gets the information about a specific LED, you need to run [loadLedInformation](#bool-loadledinformationstdstring-profilename) before calling this.
 
 ## Other Classes
 
