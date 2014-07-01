@@ -76,7 +76,7 @@ TODO
 ((Lightpack::RGBCOLOR)(unsigned char)(r)|((unsigned char)(g)<<8)|((unsigned char)(b)<<16))
 ```
 
-### `#define GET_RED(n)`
+### ```cpp#define GET_RED(n)```
 
 - **Params**: n - a [RGBCOLOR](#typedef-int-rgbcolor) value, gets the red part
 
