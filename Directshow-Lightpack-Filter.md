@@ -4,7 +4,7 @@ Note that this is only compatible with **Windows**.
 
 # Compile
 
-Instructions for compiling this project is [here](#4-build-lightpack-directshow-filter-windows).
+Instructions for compiling this project is [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building-the-Source#4-build-lightpack-directshow-filter-windows).
 
 # Add to Project
 
