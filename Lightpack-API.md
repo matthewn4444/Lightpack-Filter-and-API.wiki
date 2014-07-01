@@ -13,6 +13,8 @@ This is the cross-platform C++ API to speak to Lightpack either directly or thro
     - [Rect(int x, int y, int width, int height)](#rectint-x-int-y-int-width-int-height)
     - [inline int area()](#inline-int-area)
   - [Led Class](#led-class)
+    - [Led()](#led)
+    - []
   - [RESULT (Enum)](#result-enum)
 
 # Add to Project
@@ -69,13 +71,28 @@ Default Constructor
 
 #### `Rect(int x, int y, int width, int height)`
 
-Constructor specifying the x, y, width and height of the rectangle.
+- **Params**: x - x position of rectangle
+- **Params**: y - y position of rectangle
+- **Params**: width - width of rectangle
+- **Params**: height - height of rectangle
 
 #### `inline int area()`
 
 - **Return:** gets the area (width x height)
 
 ### Led Class
+
+This class is for the Prismatik ini file in the home directory.
+
+#### `Led()`
+
+Default Constructor
+
+#### `Led(int id, Rect rect, bool enabled = true)`
+
+- **Params**: id - id of LED (usually the position of the LED + 1)
+- **Params**: rect - rectangle space for each LED
+- **Params**: enabled - specifies if this LED is enabled
 
 ### RESULT (Enum)
 
