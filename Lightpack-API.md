@@ -60,6 +60,18 @@ Sets a color of one LED.
 
 ### Rect Class
 
+#### `Rect()`
+
+Default Constructor
+
+#### `Rect(int x, int y, int width, int height)`
+
+Constructor specifying the x, y, width and height of the rectangle.
+
+#### `inline int area()`
+
+- **Return:** gets the area (width x height)
+
 ### Led Class
 
 ### RESULT (Enum)
