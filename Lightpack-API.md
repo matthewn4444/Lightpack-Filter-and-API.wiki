@@ -230,10 +230,87 @@ Disconnects this API to the devices.
 - **Params**: value - refresh value, default is 0
 - **Return**: whether this call worked, if false, device has disconnected
 
-
-
-
 ## PrismatikClient
+
+### `STATUS (Enum)`
+
+- ON
+- OFF
+- DEVICE_ERROR
+- UNKNOWN
+
+Describes the status of the lightpack device.
+
+### `PrismatikClient()`
+
+Default Constructor
+
+### `std::vector<std::string> getProfiles()`
+
+- **Return**: returns a vector of strings of profile names
+
+Gets all the profile names created in Prismatik.
+
+### `std::string getProfile()`
+
+- **Return**: get the current profile name
+
+### `STATUS getStatus()`
+
+- **Return**: [STATUS](#status-enum)
+
+Gets the current status of the lightpack device
+
+### `RESULT getAPIStatus()`
+
+- **Return:** [RESULT](#result-enum)
+
+Gets Prismatik's status, whether it is busy or not.
+
+### `RESULT connect(const std::string& host, unsigned int port, const std::vector<int>& ledMap, const std::string& apikey = "")`
+
+- **Params**: host - host of Prismatik, default is 127.0.0.1
+- **Params**: port - port of Prismatik, default is 3636
+- **Params**: ledMap - if your leds are not in order, you can specify it in the new order otherwise you can leave this blank (with `{}`)
+- **Params**: _[optional]_ apikey - if Prismatik needs an apikey, then put it here
+- **Return:** [RESULT](#result-enum)
+
+Connects to via sockets to Prismatik. It will fail when something else is connected to Prismatik.
+
+### `RESULT setProfile(std::string profile)`
+
+- **Params**: profile - change Prismatik's current profile if it exists
+- **Return:** [RESULT](#result-enum)
+
+### `RESULT lock()`
+
+- **Return:** [RESULT](#result-enum)
+
+After [connecting](), you should lock so you can use any methods in this class.
+
+### `RESULT unlock()`
+
+- **Return:** [RESULT](#result-enum)
+
+You can unlock from Prismatik. You don't need to use this to [disconnect](), disconnect will unlock.
+
+### `void disconnect()`
+
+Disconnects from Prismatik. This will also unlock. You don't need to do this when PrismatikClient is about to go out of scope, it will disconnect.
+
+### `bool loadLedInformation(std::string profileName)`
+
+- **Params**: profile - change Prismatik's current profile if it exists
+- **Return:** true or false whether it was able to read the settings.ini file
+
+This will load all the LED information from the settings.ini file from your home directory. Later you can use [getLedInfo]() to get information about each LED.
+
+### `inline const Led& getLedInfo(int i)`
+
+- **Params**: i - get information about a specific LED
+- **Return:** [Led](#led-class)
+
+Gets the information about a specific LED, you need to run [loadLedInformation]() before calling this.
 
 ## Other Classes
 
