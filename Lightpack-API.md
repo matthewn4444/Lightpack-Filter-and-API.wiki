@@ -39,7 +39,7 @@ This is a base class for Lightpack device Class and PrismatikClient. You can inh
 
 - **Return**: number of LEDs connected to the API
 
-### `virtual RESULT setColor(int n, int red, int green, int blue)`
+### `virtual RESULT setColor(int n, int r, int g, int b)`
 
 - **Params:** n - which LED (0->10 or more) to set the color
 - **Params:** red - red color (0->255)
