@@ -2,7 +2,7 @@ This is the cross-platform C++ API to speak to Lightpack either directly or thro
 
 # Add to Project
 
-To add this to your project, you need to [compile the API](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building-the-Source#2-build-lightpack-c-api).
+To add this to your project, you need to [compile the API](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building-the-Source#2-build-lightpack-c-api) first.
 
 ## Windows
 
