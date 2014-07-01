@@ -3,6 +3,8 @@ This is the cross-platform C++ API to speak to Lightpack either directly or thro
 # Contents
 
 - LedBase
+   - [size_t getCountLeds()]()
+   - [RESULT setColor(int n, int r, int g, int b)]()
 - LedDevice (Lightpack device class)
 - PrismatikClient
 - Other Classes
@@ -35,16 +37,16 @@ TODO
 
 This is a base class for Lightpack device Class and PrismatikClient. You can inherit this class and implement the virtual members to be used in the API.
 
-### `virtual size_t getCountLeds()`
+### `size_t getCountLeds()`
 
 - **Return**: number of LEDs connected to the API
 
-### `virtual RESULT setColor(int n, int r, int g, int b)`
+### `RESULT setColor(int n, int r, int g, int b)`
 
 - **Params:** n - which LED (0->10 or more) to set the color
-- **Params:** red - red color (0->255)
-- **Params:** green - red color (0->255)
-- **Params:** blue - red color (0->255)
+- **Params:** r - red color (0->255)
+- **Params:** g - red color (0->255)
+- **Params:** b - red color (0->255)
 - **Return:** one of the items in RESULT
 
 Sets a color of one LED.
@@ -53,3 +55,19 @@ Sets a color of one LED.
 
 
 ## PrismatikClient
+
+## Other Classes
+
+### Rect Class
+
+### Led Class
+
+### RESULT
+
+- OK
+- FAIL
+- BUSY
+- NOT_LOCKED
+- IDLE
+
+Various returns from various functions similar to [https://gist.github.com/brunql/1391642](https://gist.github.com/brunql/1391642).
