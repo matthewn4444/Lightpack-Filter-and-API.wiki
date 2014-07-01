@@ -30,10 +30,20 @@ TODO
    - [typedef int RGBCOLOR](#typedef-int-rgbcolor)
    - [static const unsigned int DefaultBrightness](#static-const-unsigned-int-defaultbrightness)
    - [static const unsigned int DefaultSmooth](#static-const-unsigned-int-defaultsmooth)
-   - [static const double DefaultGamma](#static-const-double-defaultgamma)
+   - [static const double DefaultGamma](#static-const-double-defaultgamma)  
 - LedBase
-   - [size_t getCountLeds()]()
-   - [RESULT setColor(int n, int r, int g, int b)]()
+   - [size_t getCountLeds()](#size_t-getcountleds)
+   - [RESULT setColor(int n, int r, int g, int b)](#result-setcolorint-n-int-r-int-g-int-b)
+   - [RESULT setColor(int n, RGBCOLOR color)](#result-setcolorint-n-rgbcolor-color)
+   - [RESULT setColors(std::vector<RGBCOLOR>& colors)](#result-setcolorsstdvectorrgbcolor-colors)
+   - [RESULT setColors(const RGBCOLOR* colors, size_t length)](#result-setcolorsconst-rgbcolor-colors-size_t-length)
+   - [RESULT setColorToAll(int red, int green, int blue)](#result-setcolortoallint-red-int-green-int-blue)
+   - [RESULT setColorToAll(RGBCOLOR color)](#result-setcolortoallrgbcolor-color)
+   - [RESULT setGamma(double value)](#result-setgammadouble-value)
+   - [RESULT setBrightness(int value)](#result-setbrightnessint-value)
+   - [RESULT setSmooth(int value)](#result-setsmoothint-value)
+   - [RESULT turnOn()](#result-turnon)
+   - [RESULT turnOff()](#result-turnoff)
 - LedDevice (Lightpack device class)
 - PrismatikClient
 - Other Classes
