@@ -9,6 +9,9 @@ This is the cross-platform C++ API to speak to Lightpack either directly or thro
 - PrismatikClient
 - Other Classes
   - [Rect Class](#rect-class)
+    - [Rect()](#rect)
+    - [Rect(int x, int y, int width, int height)]()
+    - [inline int area()]()
   - [Led Class](#led-class)
   - [RESULT (Enum)](#result-enum)
 
