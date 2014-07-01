@@ -45,21 +45,21 @@ prismatik.connect(function(isConnected) {
 
 ### API List
 - [prismatik.connect(fn, opts)](#prismatikconnectfn-opts)
-- [prismatik.getCountLeds(fn)]()
-- [prismatik.getProfiles(fn)]()
-- [prismatik.getProfile(fn)]()
-- [prismatik.getStatus(fn)]()
-- [prismatik.getAPIStatus(fn)]()
-- [prismatik.setProfile(name, fn)]()
-- [prismatik.setGamma(n, fn)]()
-- [prismatik.setSmooth(n, fn)]()
-- [prismatik.setBrightness(n, fn)]()
-- [prismatik.setColorToAll(r, g, b, fn)]()
-- [prismatik.setColors(rgbArray, fn)]()
-- [prismatik.setColor(n, r, g, b, fn)]()
-- [prismatik.lock(fn)]()
-- [prismatik.unlock(fn)]()
-- [prismatik.on(evtName, fn)]()
+- [prismatik.getCountLeds(fn)](#prismatikgetcountledsfn)
+- [prismatik.getProfiles(fn)](#prismatikgetprofilesfn)
+- [prismatik.getProfile(fn)](#prismatikgetprofilefn)
+- [prismatik.getStatus(fn)](#prismatikgetstatusfn)
+- [prismatik.getAPIStatus(fn)](#prismatikgetapistatusfn)
+- [prismatik.setProfile(name, fn)](#prismatiksetprofilename-fn)
+- [prismatik.setGamma(n, fn)](#prismatiksetgamman-fn)
+- [prismatik.setSmooth(n, fn)](#prismatiksetsmoothn-fn)
+- [prismatik.setBrightness(n, fn)](#prismatiksetbrightnessn-fn)
+- [prismatik.setColorToAll(r, g, b, fn)](#prismatiksetcolortoallr-g-b-fn)
+- [prismatik.setColors(rgbArray, fn)](#prismatiksetcolorsrgbarray-fn)
+- [prismatik.setColor(n, r, g, b, fn)](#prismatiksetcolorn-r-g-b-fn)
+- [prismatik.lock(fn)](#prismatiklockfn)
+- [prismatik.unlock(fn)](#prismatikunlockfn)
+- [prismatik.on(evtName, fn)](#prismatikonevtname-fn)
 
 ### `prismatik.connect(fn, opts)`
 
@@ -70,7 +70,7 @@ prismatik.connect(function(isConnected) {
    - _apikey_: if Prismatik specifies for an API key, then you have to match it
 - **Callback:** fn - first argument is if socket has successfully connected to Prismatik
 
-Connects to Prismatik with the options specified. If no options specified, it will use the defaults. The callback is triggered after connection or timeout with the first argument as a boolean to see if it connected or not. This does not mean that Lightpack has connected. Normally you [lock]() after calling this or else no other commands will work.
+Connects to Prismatik with the options specified. If no options specified, it will use the defaults. The callback is triggered after connection or timeout with the first argument as a boolean to see if it connected or not. This does not mean that Lightpack has connected. Normally you [lock](#prismatiklockfn) after calling this or else no other commands will work.
 
 ### `prismatik.getCountLeds(fn)`
 
