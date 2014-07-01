@@ -45,6 +45,7 @@ prismatik.connect(function(isConnected) {
 
 ### API List
 - [prismatik.connect(fn, opts)](#prismatikconnectfn-opts)
+- [prismatik.disconnect(fn)](#prismatikdisconnectfn)
 - [prismatik.getCountLeds(fn)](#prismatikgetcountledsfn)
 - [prismatik.getProfiles(fn)](#prismatikgetprofilesfn)
 - [prismatik.getProfile(fn)](#prismatikgetprofilefn)
@@ -177,13 +178,13 @@ This will set a color to one LED.
 
 - **Callback:** fn - true or false if it worked (or is connected)
 
-Locks this application to Prismatik and nothing else can use it. If the argument in the callback is false, then it failed to lock and you cannot use any of the functions in this API except [disconnect]().
+Locks this application to Prismatik and nothing else can use it. If the argument in the callback is false, then it failed to lock and you cannot use any of the functions in this API except [disconnect](#prismatikdisconnectfn).
 
 ### `prismatik.unlock(fn)`
 
 - **Callback:** fn - true or false if it worked (or is connected)
 
-Unlocks this application from Prismatik. You do not need to use this when [disconnecting]() because disconnect will unlock as well.
+Unlocks this application from Prismatik. You do not need to use this when [disconnecting](#prismatikdisconnectfn) because disconnect will unlock as well.
 
 ### `prismatik.on(evtName, fn)`
 
