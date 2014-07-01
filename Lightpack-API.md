@@ -55,7 +55,7 @@ TODO
 - PrismatikClient
    - [STATUS (Enum)](#status-enum)
    - [PrismatikClient()](#prismatikclient-1)
-   - [std::vector<std::string> getProfiles()](#stdvectorstdstring-getprofiles)
+   - [std::vector&lt;std::string&gt; getProfiles()](#stdvectorstdstring-getprofiles)
    - [std::string getProfile()](#stdstring-getprofile)
    - [STATUS getStatus()](#status-getstatus)
    - [RESULT connect(const std::string& host, unsigned int port, const std::vector<int>& ledMap, const std::string& apikey = "")](#result-connectconst-stdstring-host-unsigned-int-port-const-stdvectorint-ledmap-const-stdstring-apikey--)
