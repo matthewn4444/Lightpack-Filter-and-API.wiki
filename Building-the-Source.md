@@ -71,6 +71,7 @@ This uses `CreateMutex("Name")` (documentation [here](http://msdn.microsoft.com/
 
 1. Open folder **<root>/nodejs/app-mutex/**
 2. Install [Cygwin-bash](https://www.cygwin.com/) or [Git-bash](http://git-scm.com/downloads)
+2. Install [nw-gyp](https://github.com/nwjs/nw-gyp), also needs Python 2.7.3 (read their instructions)
 3. Run `configure-win.sh`
 4. Change folder to **/vs12**
 5. Run **app-mutex.sln**
