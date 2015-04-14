@@ -36,7 +36,7 @@ There isn't a make file but I assume since the libraries are cross-platform, thi
 ### Windows
 
 1. Change folders to **nodejs/lightpack**
-2. Install [nw-gyp](https://github.com/nwjs/nw-gyp), also needs Python 2.7.3 (read their instructions)
+2. Install [Node.js](https://nodejs.org/) and [nw-gyp](https://github.com/nwjs/nw-gyp), also needs Python 2.7.3 (read their instructions)
 2. Install [Cygwin-bash](https://www.cygwin.com/) or [Git-bash](http://git-scm.com/downloads)
 3. Run **configure-win.sh** (only works if you have bash installed)
 4. Change folders to **vs12/**
@@ -71,7 +71,7 @@ This uses `CreateMutex("Name")` (documentation [here](http://msdn.microsoft.com/
 
 1. Open folder **<root>/nodejs/app-mutex/**
 2. Install [Cygwin-bash](https://www.cygwin.com/) or [Git-bash](http://git-scm.com/downloads)
-2. Install [nw-gyp](https://github.com/nwjs/nw-gyp), also needs Python 2.7.3 (read their instructions)
+2. Install [Node.js](https://nodejs.org/) and [nw-gyp](https://github.com/nwjs/nw-gyp), also needs Python 2.7.3 (read their instructions)
 3. Run `configure-win.sh`
 4. Change folder to **/vs12**
 5. Run **app-mutex.sln**
