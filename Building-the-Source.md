@@ -85,7 +85,7 @@ To use this in your project follow instructions [here](https://github.com/matthe
 
 Assuming all of the above is built correctly, you can now build the interface.
 
-1. Download the Node-webkit prebuild libraries [here](https://github.com/rogerwang/node-webkit) for Windows 32bit
+1. Download the Node-webkit prebuild libraries [here](https://github.com/rogerwang/node-webkit) for Windows 32bit (I used version [0.8.6](http://dl.node-webkit.org/v0.8.6/node-webkit-v0.8.6-win-ia32.zip))
 2. Create a folder in **<root>/nodejs/** called **nw-binaries** and extract all the items from step 1 to this folder
 3. Make sure [Node.js](http://nodejs.org/) is installed
 4. Change folder **<root>/directshow/Lightpack-filter-gui/**
