@@ -21,7 +21,7 @@ Download Git and clone the repo
 ### Windows
 
 1. Go to the folder of the repo
-2. Run **Lightpack.sln** inside Visual Studio (2013)
+2. Run **Lightpack.sln** inside Visual Studio (2012)
 3. Build project **LightpackAPI**
 4. [Optional] you can build the **Test** project to test that Lightpack works (after plugging the USB in)
 
@@ -36,11 +36,11 @@ There isn't a make file but I assume since the libraries are cross-platform, thi
 ### Windows
 
 1. Change folders to **nodejs/lightpack**
-2. Install [nw-gyp](https://github.com/nwjs/nw-gyp), also needs Python (read their instructions)
+2. Install [nw-gyp](https://github.com/nwjs/nw-gyp), also needs Python 2.7.3 (read their instructions)
 2. Install [Cygwin-bash](https://www.cygwin.com/) or [Git-bash](http://git-scm.com/downloads)
 3. Run **configure-win.sh** (only works if you have bash installed)
-4. Change folders to **vs13/**
-5. Open **lightpack.sln** in Visual Studio 2013
+4. Change folders to **vs12/**
+5. Open **lightpack.sln** in Visual Studio 2012
 6. Change the build to **Release** (debug will NOT work)
 7. Build the project and **lightpack.node** will be inside **<root>/Release** folder
 
@@ -58,7 +58,7 @@ To use this in your project follow instructions [here](https://github.com/matthe
 1. You must have Directshow installed on your computer, if not install it [here](http://www.microsoft.com/en-us/download/details.aspx?id=8279), the Windows SDK 7.1 installer
 2. Add Directshow to your environment variables with the key **DIRECTSHOW_HOME** on the folder **(SDK samples root)\DirectShow** in Program Files ![directshow](http://i.imgur.com/sV6Ptic.png)
 
-3. Open **Lightpack.sln** in Visual Studio 2013 from root folder of repo
+3. Open **Lightpack.sln** in Visual Studio 2012 from root folder of repo
 4. You must have Directshow and the environment variables set from step 2 or else this will not compile
 5. Change build to **Release**
 6. Build **Lightpack-filter** project and the **lightpack.ax** file should be in **<root>/Release**
@@ -72,7 +72,7 @@ This uses `CreateMutex("Name")` (documentation [here](http://msdn.microsoft.com/
 1. Open folder **<root>/nodejs/app-mutex/**
 2. Install [Cygwin-bash](https://www.cygwin.com/) or [Git-bash](http://git-scm.com/downloads)
 3. Run `configure-win.sh`
-4. Change folder to **/vs13**
+4. Change folder to **/vs12**
 5. Run **app-mutex.sln**
 6. Change the Build to **Release**
 7. Build the project and **app-mutex.node** will be in **<root>/Release**
