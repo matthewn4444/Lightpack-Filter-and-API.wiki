@@ -47,6 +47,7 @@ There isn't a make file but I assume since the libraries are cross-platform, thi
 ### Mac & Linux
 
 1. Change folders to **nodejs/lightpack**
+2. Install [Node.js](https://nodejs.org/) and [nw-gyp](https://github.com/nwjs/nw-gyp), also needs Python 2.7.3 (read their instructions)
 2. Run `$ nw-gyp configure --target=0.9.2` (change target with other versions of Node-webkit)
 3. You should have a MakeFile, you will need to add dependencies to Lightpack C++ API (TODO)
 4. Run `nw-gyp build` to build the extension
