@@ -23,6 +23,7 @@ Download Git and clone the repo
 1. Go to the folder of the repo
 2. Run **Lightpack.sln** inside Visual Studio (2013)
 3. Build project **LightpackAPI**
+4. If you have errors like missing build tools 12, download this [tools](http://www.microsoft.com/en-au/download/details.aspx?id=40760)
 4. [Optional] you can build the **Test** project to test that Lightpack works (after plugging the USB in)
 
 To use this in your project follow instructions [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Lightpack-API#add-to-project)
