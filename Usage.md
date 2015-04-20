@@ -62,3 +62,19 @@ _These settings will only work when Media Player Classic or any other video play
 - [madVR](http://www.madvr.com/)
 - [SVP](http://www.svp-team.com/)
 - [Lav Filters](https://code.google.com/p/lavfilters/)
+
+## Crashing, video flipped, not rendering
+
+TODO
+- Crash
+do not use internal subs
+Lightpack -> directsubs
+
+- Upside down
+do not use internal subs
+Lightpack -> directsubs -> ffdshow
+
+- Stops rendering
+do not use internal subs
+ffdshow -> directsubs -> lightpack
+
