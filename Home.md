@@ -1,3 +1,5 @@
+# WORK IN PROGRESS, I AM FIXING THE APPLICATION AND FILTER, PLEASE WAIT FOR NEXT RELEASE
+
 Welcome to the wiki. It has information how to use and compile both the API and Directshow filter.
 
 #Installation
