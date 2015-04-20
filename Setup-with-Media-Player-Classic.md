@@ -19,3 +19,17 @@
 6. Press ok and exit the application
 
 7. You can now play the video. To setup Lightpack LED location, view interface usage [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Usage)
+
+# Issues with MPC and Other Filters
+
+- Crash
+do not use internal subs
+Lightpack -> directsubs
+
+- Upside down
+do not use internal subs
+Lightpack -> directsubs -> ffdshow
+
+- Stops rendering
+do not use internal subs
+ffdshow -> directsubs -> lightpack
