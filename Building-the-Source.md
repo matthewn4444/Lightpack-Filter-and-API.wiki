@@ -2,6 +2,8 @@
 
 To build one of the following, you must do everything above it since it will be dependent on it.
 
+TODO update back to visual studio 13 (community)
+
 1. [Getting the Source](#1-getting-the-source)
 2. [Build Lightpack C++ API](#2-build-lightpack-c-api)
 3. [Build Lightpack Directshow filter](#3-build-lightpack-nodejs-extension)
@@ -14,7 +16,7 @@ To build one of the following, you must do everything above it since it will be 
 
 Download Git and clone the repo
 
-```git clone git@github.com:matthewn4444/Lightpack-Filter-and-API.git```
+```git clone https://github.com/matthewn4444/Lightpack-Filter-and-API.git```
 
 ## 2. Build Lightpack C++ API
 
@@ -59,9 +61,11 @@ To use this in your project follow instructions [here](https://github.com/matthe
 1. You must have Directshow installed on your computer, if not install it [here](http://www.microsoft.com/en-us/download/details.aspx?id=8279), the Windows SDK 7.1 installer
 2. Add Directshow to your environment variables with the key **DIRECTSHOW_HOME** on the folder **(SDK samples root)\DirectShow** in Program Files ![directshow](http://i.imgur.com/sV6Ptic.png)
 
+3. Add [dlib](http://sourceforge.net/projects/dclib/files/latest/download) to your environment variables with the key **DLIB_HOME**; this is used for lightweight sockets
+
 3. Open **Lightpack.sln** in Visual Studio 2012 from root folder of repo
 4. You must have Directshow and the environment variables set from step 2 or else this will not compile
-5. Change build to **Release**
+5. Change build to **Release** (Debug is very slow)
 6. Build **Lightpack-filter** project and the **lightpack.ax** file should be in **<root>/Release**
 
 To use this in your project follow instructions [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Directshow-Lightpack-Filter)
