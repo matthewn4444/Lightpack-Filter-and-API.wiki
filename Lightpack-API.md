@@ -226,7 +226,7 @@ Connects the API to the devices. This is needed to run any other methods of this
 
 - **Return**: whether the device connected to the API or not
 
-Reconnects the API to the devices.
+Reconnects the API to the devices. You can use this in a thread and check differences in led count to detect when a Lightpack module has been connected or disconnected.
 
 ### `void closeDevices()`
 
