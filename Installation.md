@@ -32,7 +32,9 @@
 
 4. You will see this dialog if you opened the interface before. If you press **yes**, then it will delete your settings file on your computer. ![Settings](http://i.imgur.com/HqwA9hs.png)
 
-5. Done
+5. Open MPC and remove the Lightpack filter from the external filters list.
+
+6. Done
 
 ##From package
 
