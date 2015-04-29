@@ -22,14 +22,45 @@
 
 # Issues with MPC and Other Filters
 
-- Crash
-do not use internal subs
-Lightpack -> directsubs
+There are compatibility issues with other filters, namely DirectVobSub. Here is a list with the specific configuration.
 
-- Upside down
-do not use internal subs
-Lightpack -> directsubs -> ffdshow
+### Crash on Close
+Most likely your MPC's external filters are as follows:
 
-- Stops rendering
-do not use internal subs
-ffdshow -> directsubs -> lightpack
+- Lightpack
+- DirectVobSub
+
+####Solution
+
+Do one of the following
+
+- Use MPC's internal subtitle render (Options -> Playback -> Check "Use the built-in subtitle renderer"
+- Use preview release of [xy-vsfilter](https://code.google.com/p/xy-vsfilter/wiki/Downloads), DO NOT USE STABLE
+- Move ***DirectVobSub*** above ***Lightpack***
+
+### Video is Rendered Upside-down
+Most likely your MPC's external filters are as follows:
+
+- Lightpack
+- DirectVobSub
+- FFDshow (raw) video filter
+
+####Solution
+Do one of the following
+
+- Use MPC's internal subtitle render (Options -> Playback -> Check "Use the built-in subtitle renderer"
+- Use preview release of [xy-vsfilter](https://code.google.com/p/xy-vsfilter/wiki/Downloads), DO NOT USE STABLE
+
+### Video Stops Rendering (Audio plays)
+Most likely your MPC's external filters are as follows:
+
+- FFDshow (raw) video filter
+- DirectVobSub
+- Lightpack
+
+####Solution
+Do one of the following
+
+- Use MPC's internal subtitle render (Options -> Playback -> Check "Use the built-in subtitle renderer"
+- Use preview release of [xy-vsfilter](https://code.google.com/p/xy-vsfilter/wiki/Downloads), DO NOT USE STABLE
+- Turn off SVP (this is not the best choice :D )
