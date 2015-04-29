@@ -8,7 +8,7 @@
 
 3. Literally just keep pressing **Next**, then **Install**
 
-4. Done. Now you can check setting up with [Media Player Classic](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Setup-with-Media-Player-Classic)
+4. Done. Now you can set up this filter with [Media Player Classic](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Setup-with-Media-Player-Classic)
 
 ##With package
 
@@ -41,5 +41,7 @@
 2. Run **uninstallFilter.bat** with admin rights to uninstall the filter ![uninstall filter](http://i.imgur.com/bFlt69k.png)
 
 3. Delete the folder
+
+4. Now you can set up this filter with [Media Player Classic](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Setup-with-Media-Player-Classic)
 
 4. Done
