@@ -2,8 +2,6 @@
 
 To build one of the following, you must do everything above it since it will be dependent on it.
 
-TODO update back to visual studio 13 (community)
-
 1. [Getting the Source](#1-getting-the-source)
 2. [Build Lightpack C++ API](#2-build-lightpack-c-api)
 3. [Build Lightpack Directshow filter](#3-build-lightpack-nodejs-extension)
@@ -11,6 +9,15 @@ TODO update back to visual studio 13 (community)
 5. [Build Application mutex Node.js extension](#5-build-application-mutex-nodejs-extension-windows)
 6. [Build the Lightpack filter interface](#6-build-the-lightpack-filter-interface-windows)
 7. [Build the installer file](#7-build-the-installer-file)
+
+## 0. Prerequisites
+
+1. Install [Visual Studio 2013 Community Edition](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)
+2. Install [Git bash](http://git-scm.com/downloads)
+3. Install [Node.js](https://nodejs.org/)
+4. Install [Python 2.7.3](https://www.python.org/download/releases/2.7.3/)
+5. Install [Directshow from Microsoft](http://www.microsoft.com/en-us/download/details.aspx?id=8279)
+6. Install [dlib](http://dlib.net/)
 
 ## 1. Getting the Source
 
@@ -23,7 +30,7 @@ Download Git and clone the repo
 ### Windows
 
 1. Go to the folder of the repo
-2. Run **Lightpack.sln** inside Visual Studio (2012)
+2. Run **Lightpack.sln** inside Visual Studio (2013)
 3. Build project **LightpackAPI**
 4. [Optional] you can build the **Test** project to test that Lightpack works (after plugging the USB in)
 
@@ -38,18 +45,18 @@ There isn't a make file but I assume since the libraries are cross-platform, thi
 ### Windows
 
 1. Change folders to **nodejs/lightpack**
-2. Install [Node.js](https://nodejs.org/) and [nw-gyp](https://github.com/nwjs/nw-gyp), also needs Python 2.7.3 (read their instructions)
-2. Install [Cygwin-bash](https://www.cygwin.com/) or [Git-bash](http://git-scm.com/downloads)
+2. Install [nw-gyp](https://github.com/nwjs/nw-gyp) (with node), also needs Python 2.7.3 (read their instructions)
+2. Install [Git-bash](http://git-scm.com/downloads)
 3. Run **configure-win.sh** (only works if you have bash installed)
-4. Change folders to **vs12/**
-5. Open **lightpack.sln** in Visual Studio 2012
+4. Change folders to **vs/**
+5. Open **lightpack.sln** in Visual Studio 2013
 6. Change the build to **Release** (debug will NOT work)
 7. Build the project and **lightpack.node** will be inside **<root>/Release** folder
 
 ### Mac & Linux
 
 1. Change folders to **nodejs/lightpack**
-2. Install [Node.js](https://nodejs.org/) and [nw-gyp](https://github.com/nwjs/nw-gyp), also needs Python 2.7.3 (read their instructions)
+2. Install [nw-gyp](https://github.com/nwjs/nw-gyp), also needs Python 2.7.3 (read their instructions)
 2. Run `$ nw-gyp configure --target=0.9.2` (change target with other versions of Node-webkit)
 3. You should have a MakeFile, you will need to add dependencies to Lightpack C++ API (TODO)
 4. Run `nw-gyp build` to build the extension
@@ -62,8 +69,7 @@ To use this in your project follow instructions [here](https://github.com/matthe
 2. Add Directshow to your environment variables with the key **DIRECTSHOW_HOME** on the folder **(SDK samples root)\DirectShow** in Program Files ![directshow](http://i.imgur.com/sV6Ptic.png)
 
 3. Add [dlib](http://sourceforge.net/projects/dclib/files/latest/download) to your environment variables with the key **DLIB_HOME**; this is used for lightweight sockets
-
-3. Open **Lightpack.sln** in Visual Studio 2012 from root folder of repo
+3. Open **Lightpack.sln** in Visual Studio 2013 from root folder of repo
 4. You must have Directshow and the environment variables set from step 2 or else this will not compile
 5. Change build to **Release** (Debug is very slow)
 6. Build **Lightpack-filter** project and the **lightpack.ax** file should be in **<root>/Release**
@@ -75,10 +81,9 @@ To use this in your project follow instructions [here](https://github.com/matthe
 This uses `CreateMutex("Name")` (documentation [here](http://msdn.microsoft.com/en-ca/library/windows/desktop/ms682411%28v=vs.85%29.aspx)) for Node.js so that other applications can tell if a Node-webkit application is running by checking the global mutex. This only works on Windows because the API is for Windows.
 
 1. Open folder **<root>/nodejs/app-mutex/**
-2. Install [Cygwin-bash](https://www.cygwin.com/) or [Git-bash](http://git-scm.com/downloads)
-2. Install [Node.js](https://nodejs.org/) and [nw-gyp](https://github.com/nwjs/nw-gyp), also needs Python 2.7.3 (read their instructions)
+2. Install [nw-gyp](https://github.com/nwjs/nw-gyp), also needs Python 2.7.3 (read their instructions)
 3. Run `configure-win.sh`
-4. Change folder to **/vs12**
+4. Change folder to **/vs**
 5. Run **app-mutex.sln**
 6. Change the Build to **Release**
 7. Build the project and **app-mutex.node** will be in **<root>/Release**
