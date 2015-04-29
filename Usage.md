@@ -1,5 +1,7 @@
 ## Pre-Setup
 
+**BEFORE YOU READ HOW TO USE THIS APPLICATION, SETUP MPC!**
+
 Make sure you setup Media Player Classic (go [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Setup-with-Media-Player-Classic))
 
 # Accessing the Application
