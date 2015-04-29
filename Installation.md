@@ -42,6 +42,6 @@
 
 3. Delete the folder
 
-4. Now you can set up this filter with [Media Player Classic](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Setup-with-Media-Player-Classic)
+4. Open MPC and remove the Lightpack filter from the external filters list.
 
 4. Done
