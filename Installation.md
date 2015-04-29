@@ -2,7 +2,7 @@
 
 ## With Installer
 
-1. Download the installer here: [setup.exe](https://github.com/matthewn4444/Lightpack-Filter-and-API/releases/download/v0.5.0b/setup.exe)
+1. Download the installer here: [setup.exe](https://github.com/matthewn4444/Lightpack-Filter-and-API/releases/download/v0.6.0/setup.exe)
 
 2. Run setup.exe
 
@@ -12,7 +12,7 @@
 
 ##With package
 
-1. Download the package: [lightpack-filter.zip](https://github.com/matthewn4444/Lightpack-Filter-and-API/releases/download/v0.5.0b/lightpack-filter.zip?p=232)
+1. Download the package: [lightpack-filter.zip](https://github.com/matthewn4444/Lightpack-Filter-and-API/releases/download/v0.6.0/lightpack-filter.zip?p=232)
 
 2. Extract the package to a folder ![Extracting pointer](http://i.imgur.com/vvGvZEv.png)
 
