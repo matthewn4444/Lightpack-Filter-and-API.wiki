@@ -43,8 +43,12 @@ _These settings will take in affect when the USB is plugged in_
 2. Fullscreen: enter fullscreen mode to edit the LED positions
 
 3. Width Percentage: this defines the width of the vertical LEDs (left and right)
+   
+   - Faster and more accurate when smaller
 
 4. Height Percentage: this defines the height of the horizontal LEDs (top and bottom)
+   
+   - Faster and more accurate when smaller
 
 5. Restore Defaults: reset the the sliders and LEDs to their default values
 
@@ -52,11 +56,17 @@ _These settings will take in affect when the USB is plugged in_
 
 _These settings will only work when Media Player Classic or any other video player is running_
 
-![Connection Settings](http://i.imgur.com/hsi3dNb.png)
+![Connection Settings](https://i.imgur.com/9D7xzPR.png)
+
+The title bar says how many lightpack leds are connected.
 
 1. Lightpack is (not) connected: this tells the user if the lights are connected to the interface
 
 2. Communication Port: Change the port to communicate to the media player (leave at default)
+
+3. **Multiple Lightpacks only**: Sometimes multiple Lightpack modules will be read in the incorrect order. Swap the modules (by dragging and dropping) here to force this app to read the modules in the new order without needing to repositioning all the leds in the other tab. 
+
+   It will read 10 leds from each module in a row and if you setup your leds in order behind your tv and the suddenly the order is wrong, ie a set of 10 leds are swapped in the position of another 10 leds, then using this should fix the issue.
 
 # Compatibility
 
