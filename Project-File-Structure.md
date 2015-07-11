@@ -36,6 +36,9 @@ Once all the projects are built, this folder will appear and be populated with f
 - **lightpack-filter.zip**: the release package of lightpack filter
 - **setup.iss**: the Inno setup file to build **setup.exe**
 - **nw.exe**: able to run the application
+- **app/**: the resources of the GUI
+- **package.json**: manifest of the GUI for nw.js
+- Other files (debug symbols, logs etc)
 
 ## include
 
