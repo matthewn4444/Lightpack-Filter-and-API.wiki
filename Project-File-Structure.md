@@ -31,6 +31,7 @@ Once all the projects are built, this folder will appear and be populated with f
 - **installFilter.bat**: installs **lightpack.ax** filter on Windows
 - **uninstallFilter.bat**: uninstalls **lightpack.ax** filter on Windows
 - **lightpack.ax**: the lightpack directshow filter
+- **lightpack64.ax**: the lightpack directshow filter (x64)
 - **lightpack.node**: the Nodejs extension of Lightpack
 - **app-mutex.node**: the Nodejs extension of Window's mutexes
 - **lightpack-filter.zip**: the release package of lightpack filter
