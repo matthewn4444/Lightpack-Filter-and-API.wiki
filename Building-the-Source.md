@@ -13,17 +13,18 @@ To build one of the following, you must do everything above it since it will be 
 ## 0. Prerequisites
 
 1. Install [Visual Studio 2013 Community Edition](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)
-2. Install [Git bash](http://git-scm.com/downloads)
+2. Install [Git bash](http://git-scm.com/downloads) or [Cygwin Bash](http://cygwin.com/install.html)
 3. Install [Node.js](https://nodejs.org/)
 4. Install [Python 2.7.3](https://www.python.org/download/releases/2.7.3/)
 5. Install [Directshow from Microsoft](http://www.microsoft.com/en-us/download/details.aspx?id=8279)
-6. Install [dlib](http://dlib.net/)
 
 ## 1. Getting the Source
 
 Download Git and clone the repo
 
-```git clone https://github.com/matthewn4444/Lightpack-Filter-and-API.git```
+```git clone --recursive https://github.com/matthewn4444/Lightpack-Filter-and-API.git```
+
+- this will also clone ***dlib*** thirdparty library
 
 ## 2. Build Lightpack C++ API
 
@@ -68,11 +69,11 @@ To use this in your project follow instructions [here](https://github.com/matthe
 1. You must have Directshow installed on your computer, if not install it [here](http://www.microsoft.com/en-us/download/details.aspx?id=8279), the Windows SDK 7.1 installer
 2. Add Directshow to your environment variables with the key **DIRECTSHOW_HOME** on the folder **(SDK samples root)\DirectShow** in Program Files ![directshow](http://i.imgur.com/sV6Ptic.png)
 
-3. Add [dlib](http://sourceforge.net/projects/dclib/files/latest/download) to your environment variables with the key **DLIB_HOME**; this is used for lightweight sockets
 3. Open **Lightpack.sln** in Visual Studio 2013 from root folder of repo
 4. You must have Directshow and the environment variables set from step 2 or else this will not compile
 5. Change build to **Release** (Debug is very slow)
 6. Build **Lightpack-filter** project and the **lightpack.ax** file should be in **<root>/Release**
+6. Build **Lightpack-filter** project for x64 by selecting the platform from visual studio and the **lightpack64.ax** file should be in **<root>/Release**
 
 To use this in your project follow instructions [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Directshow-Lightpack-Filter)
 
@@ -98,7 +99,7 @@ Assuming all of the above is built correctly, you can now build the interface.
 2. Create a folder in **<root>/nodejs/** called **nw-binaries** and extract all the items from step 1 to this folder
 3. Make sure [Node.js](http://nodejs.org/) is installed
 4. Change folder **<root>/directshow/Lightpack-filter-gui/**
-5. Run **npm install** to download the dependencies
+5. Run **dependencies.bat** to download node.js dependencies
 6. Run **build_all.bat**
 7. You can run **run.bat** instead to run the application
 8. Change folders to **<root>/Release** to find all the files and **lightpack-filter.zip** file
@@ -108,5 +109,4 @@ You can run the GUI by running **nw.exe**.
 ## 7. Build the installer file
 
 1. Download **Inno Setup** installer [here](http://www.jrsoftware.org/isdl.php)
-2. Go to the folder **<root>/Release** and run **setup.iss**
-3. From the menu, **Build -> Compile** to compile a **setup.exe** in the same directory
+2. Run **build_all.bat** and ***setup.exe*** will be in the **<root>/Release** folder
