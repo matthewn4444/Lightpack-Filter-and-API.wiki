@@ -19,6 +19,7 @@ Contains the test project for the Lightpack C++ API
 
 Contains the Lightpack filter and its GUI
 
+- **Lighpack-filter-gui/dependencies.bat**: installs node.js dependency projects (Needs node.js installed)
 - **Lighpack-filter-gui/compile.bat**: builds the Node-webkit project and moves all the necessary files to the Release folder including the setup files, the bat files, icons, etc
 - **Lighpack-filter-gui/build_all.bat**: does compile.bat and zips up the project to **lightpack-filter.zip**
 - **Lighpack-filter-gui/bat.bat**: does compile.bat and runs **nw.exe** inside the Release folder
