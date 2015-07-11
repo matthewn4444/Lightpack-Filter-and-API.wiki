@@ -6,7 +6,7 @@
 
 Contains the files for the Lightpack C++ API
 
-Contains the libraries:
+Contains the libraries (inside thirdparty folder):
 
 - [hidapi](http://www.signal11.us/oss/hidapi/): ability to speak to the USB (lightpack) device
 - [inih](https://code.google.com/p/inih/): ability to read .ini files
