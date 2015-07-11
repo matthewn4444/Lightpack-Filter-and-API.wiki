@@ -46,5 +46,7 @@ Once all the projects are built, this folder will appear and be populated with f
 
 ## lib
 
+The x64 folder holds 64 bit versions of the libraries.
+
 - **lightpack.lib**: the Lightpack C++ API library file (for Windows), Release build
 - **lightpackd.lib**: the Lightpack C++ API library file (for Windows), Debug build
