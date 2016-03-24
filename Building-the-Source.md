@@ -1,3 +1,5 @@
+**OUTDATED, CURRENTLY BEING UPDATED**
+
 # Contents
 
 To build one of the following, you must do everything above it since it will be dependent on it.
