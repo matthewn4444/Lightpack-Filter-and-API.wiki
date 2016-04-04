@@ -20,7 +20,7 @@ While the video player is running, closing the interface will minimize the appli
 
 _These settings will take in affect when the USB is plugged in_
 
-![Lights settings](http://i.imgur.com/Me8Yhw9.png)
+![Lights settings](http://i.imgur.com/VDOA9Sl.png)
 
 1. Enable Lights: Switch button that will turn lights off or on
 
@@ -31,6 +31,8 @@ _These settings will take in affect when the USB is plugged in_
 4. Gamma Color Correction: sets the gamma (0% is closer to white and 100% is saturated)
 
 5. Restore Defaults: reset the the sliders to their default values
+
+6. Lights on Close: on will leave your lights on when closing this or the video player, off will turn them off
 
 ## Positioning
 
