@@ -1,5 +1,3 @@
-**OUTDATED, CURRENTLY BEING UPDATED**
-
 # Contents
 
 Two different ways to build the entire project
