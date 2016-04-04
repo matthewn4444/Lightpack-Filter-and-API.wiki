@@ -1,8 +1,9 @@
 # Contents
 
 Two different ways to build the entire project
-1. Must be on Windows, you can run the python script to build everything
-2. Build each part individually
+
+1. [Easy](#single-build-script): Must be on Windows, you can run the python script to build everything
+2. [Harder](#building-individually): Build each part individually
 
 ## Prerequisites
 
