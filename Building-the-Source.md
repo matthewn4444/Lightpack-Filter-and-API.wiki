@@ -9,9 +9,9 @@ Two different ways to build the entire project
 
 1. Install [Visual Studio 2015 Community Edition](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)
 2. Install [Git bash](http://git-scm.com/downloads)
-3. Install [Node.js](https://nodejs.org/)
+3. Install [Node.js (5.10+)](https://nodejs.org/)
 4. Install [Python 2.7.3](https://www.python.org/download/releases/2.7.3/)
-5. Install [nw-gyp](https://github.com/nwjs/nw-gyp) if you plan to build the interface
+5. Install [nw-gyp (nw-0.12.2+)](https://github.com/nwjs/nw-gyp) if you plan to build the interface
 6. Install [Inno Setup installer](http://www.jrsoftware.org/isdl.php) if you plan to build **setup.exe**
 
 Download the source recursively
