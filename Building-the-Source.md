@@ -2,6 +2,22 @@
 
 # Contents
 
+Two different ways to build the entire project
+1. Must be on Windows, you can run the python script to build everything
+2. Build each part individually
+
+## Prerequisites
+
+1. Install [Visual Studio 2013 Community Edition](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)
+2. Install [Git bash](http://git-scm.com/downloads) or [Cygwin Bash](http://cygwin.com/install.html)
+3. Install [Node.js](https://nodejs.org/)
+4. Install [Python 2.7.3](https://www.python.org/download/releases/2.7.3/)
+5. Install [Directshow from Microsoft](http://www.microsoft.com/en-us/download/details.aspx?id=8279)
+
+## Single Build Script
+
+## Building Individually
+
 To build one of the following, you must do everything above it since it will be dependent on it.
 
 1. [Getting the Source](#1-getting-the-source)
@@ -12,15 +28,7 @@ To build one of the following, you must do everything above it since it will be 
 6. [Build the Lightpack filter interface](#6-build-the-lightpack-filter-interface-windows)
 7. [Build the installer file](#7-build-the-installer-file)
 
-## 0. Prerequisites
-
-1. Install [Visual Studio 2013 Community Edition](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)
-2. Install [Git bash](http://git-scm.com/downloads) or [Cygwin Bash](http://cygwin.com/install.html)
-3. Install [Node.js](https://nodejs.org/)
-4. Install [Python 2.7.3](https://www.python.org/download/releases/2.7.3/)
-5. Install [Directshow from Microsoft](http://www.microsoft.com/en-us/download/details.aspx?id=8279)
-
-## 1. Getting the Source
+### 1. Getting the Source
 
 Download Git and clone the repo
 
@@ -28,9 +36,9 @@ Download Git and clone the repo
 
 - this will also clone ***dlib*** thirdparty library
 
-## 2. Build Lightpack C++ API
+### 2. Build Lightpack C++ API
 
-### Windows
+#### Windows
 
 1. Go to the folder of the repo
 2. Run **Lightpack.sln** inside Visual Studio (2013)
@@ -39,13 +47,13 @@ Download Git and clone the repo
 
 To use this in your project follow instructions [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Lightpack-API#add-to-project)
 
-### Mac & Linux
+#### Mac & Linux
 
 There isn't a make file but I assume since the libraries are cross-platform, this project should compile to Linux and Mac.
 
-## 3. Build Lightpack Node.js extension
+### 3. Build Lightpack Node.js extension
 
-### Windows
+#### Windows
 
 1. Change folders to **nodejs/lightpack**
 2. Install [nw-gyp](https://github.com/nwjs/nw-gyp) (with node), also needs Python 2.7.3 (read their instructions)
@@ -56,7 +64,7 @@ There isn't a make file but I assume since the libraries are cross-platform, thi
 6. Change the build to **Release** (debug will NOT work)
 7. Build the project and **lightpack.node** will be inside **<root>/Release** folder
 
-### Mac & Linux
+#### Mac & Linux
 
 1. Change folders to **nodejs/lightpack**
 2. Install [nw-gyp](https://github.com/nwjs/nw-gyp), also needs Python 2.7.3 (read their instructions)
@@ -66,7 +74,7 @@ There isn't a make file but I assume since the libraries are cross-platform, thi
 
 To use this in your project follow instructions [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Lightpack-Node.js-Extension)
 
-# 4. Build Lightpack Directshow filter (Windows)
+### 4. Build Lightpack Directshow filter (Windows)
 
 1. You must have Directshow installed on your computer, if not install it [here](http://www.microsoft.com/en-us/download/details.aspx?id=8279), the Windows SDK 7.1 installer
 2. Add Directshow to your environment variables with the key **DIRECTSHOW_HOME** on the folder **(SDK samples root)\DirectShow** in Program Files ![directshow](http://i.imgur.com/sV6Ptic.png)
@@ -79,7 +87,7 @@ To use this in your project follow instructions [here](https://github.com/matthe
 
 To use this in your project follow instructions [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Directshow-Lightpack-Filter)
 
-## 5. Build Application mutex Node.js extension (Windows)
+### 5. Build Application mutex Node.js extension (Windows)
 
 This uses `CreateMutex("Name")` (documentation [here](http://msdn.microsoft.com/en-ca/library/windows/desktop/ms682411%28v=vs.85%29.aspx)) for Node.js so that other applications can tell if a Node-webkit application is running by checking the global mutex. This only works on Windows because the API is for Windows.
 
@@ -93,7 +101,7 @@ This uses `CreateMutex("Name")` (documentation [here](http://msdn.microsoft.com/
 
 To use this in your project follow instructions [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/App-Mutex-%28Nodejs-extension%29)
 
-## 6. Build the Lightpack filter interface (Windows)
+### 6. Build the Lightpack filter interface (Windows)
 
 Assuming all of the above is built correctly, you can now build the interface.
 
@@ -108,7 +116,7 @@ Assuming all of the above is built correctly, you can now build the interface.
 
 You can run the GUI by running **nw.exe**. 
 
-## 7. Build the installer file
+### 7. Build the installer file
 
 1. Download **Inno Setup** installer [here](http://www.jrsoftware.org/isdl.php)
 2. Run **build_all.bat** and ***setup.exe*** will be in the **<root>/Release** folder
