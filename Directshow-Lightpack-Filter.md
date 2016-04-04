@@ -8,11 +8,7 @@ Instructions for compiling this project is [here](https://github.com/matthewn444
 
 # Add to Project
 
-To add this to project, you will need to have Directshow on your computer and the includes and libs are correctly included in the project. 
-
-You can use **DirectShow.props** and **DirectShow.release.props** for respected Debug and Release builds in Visual Studio (assuming you set your path to Directshow as _DIRECTSHOW_HOME_). Then you are ready to build with this filter.
-
-1. Follow the stuff above to setup your environment with Directshow.
+1. You must have directshow setup, there is a submodule in this project you can clone from
 2. Either [register](https://github.com/matthewn4444/Lightpack-Filter-and-API/blob/master/directshow/Lightpack-filter-gui/setup-files/bats/installFilter.bat) or [include](http://www.gdcl.co.uk/2011/June/UnregisteredFilters.htm) **lightpack.ax** into your project.
 3. You can ONLY **use this filter once per graph** because there is only one set of lightpack devices, you can include it in your projects like so
 
