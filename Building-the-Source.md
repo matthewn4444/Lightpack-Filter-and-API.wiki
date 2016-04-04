@@ -2,8 +2,8 @@
 
 Two different ways to build the entire project
 
-1. [Easy](#single-build-script): Must be on Windows, you can run the python script to build everything
-2. [Harder](#building-individually): Build each part individually
+1. [Easy](#easy-single-build-script): Must be on Windows, you can run the python script to build everything
+2. [Harder](#harder-building-individually): Build each part individually
 
 ## Prerequisites
 
@@ -23,7 +23,7 @@ Download Git and clone the repo
 - this will also clone ***dlib*** thirdparty library
 - this will also clone ***directshow-sdk*** library
 
-## Single Build Script
+## Easy: Single Build Script
 
 You can only do this on **Windows**.
 
@@ -31,7 +31,7 @@ You can only do this on **Windows**.
 2. Then run the **build.py** script. It will fail if above didn't run. If it fails try to reboot pc and do step 1 again
 3. The ***setup.exe and lightpack.zip*** should be in the ***Release*** folder
 
-## Building Individually
+## Harder: Building Individually
 
 To build one of the following, you must do everything above it since it will be dependent on it. 
 
