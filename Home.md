@@ -7,13 +7,13 @@ Choose either installation or unzip the package anywhere on your computer
 
 ###Binaries (Windows x32/x64)
 
-- [Installer (0.6.2)](https://github.com/matthewn4444/Lightpack-Filter-and-API/releases/download/v0.6.2/setup.exe)
-- [Zip (0.6.2)](https://github.com/matthewn4444/Lightpack-Filter-and-API/releases/download/v0.6.2/lightpack-filter.zip)
+- [Installer (0.6.3)](https://github.com/matthewn4444/Lightpack-Filter-and-API/releases/download/v0.6.3/setup.exe)
+- [Zip (0.6.3)](https://github.com/matthewn4444/Lightpack-Filter-and-API/releases/download/v0.6.3/lightpack-filter.zip)
 
 Go [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Installation) for more information on setup and usage.
 
 ###Source Code
-- [Source code (zip)](https://github.com/matthewn4444/Lightpack-Filter-and-API/archive/v0.6.2.zip)
+- [Source code (zip)](https://github.com/matthewn4444/Lightpack-Filter-and-API/archive/v0.6.3.zip)
 
 Go [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building-the-Source) for compile and building instructions.
 
