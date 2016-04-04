@@ -34,12 +34,12 @@ You can only do this on **Windows**.
 
 To build one of the following, you must do everything above it since it will be dependent on it. 
 
-1. [Build Lightpack C++ API](#2-build-lightpack-c-api)
-2. [Build Lightpack Directshow filter](#3-build-lightpack-nodejs-extension)
-3. [Build Lightpack Node.js extension](#4-build-lightpack-directshow-filter-windows)
-4. [Build Application mutex Node.js extension](#5-build-application-mutex-nodejs-extension-windows)
-5. [Build the Lightpack filter interface](#6-build-the-lightpack-filter-interface-windows)
-6. [Build the installer file](#7-build-the-installer-file)
+1. [Build Lightpack C++ API](#1-build-lightpack-c-api)
+2. [Build Lightpack Directshow filter](#2-build-lightpack-nodejs-extension)
+3. [Build Lightpack Node.js extension](#3-build-lightpack-directshow-filter-windows)
+4. [Build Application mutex Node.js extension](#4-build-application-mutex-nodejs-extension-windows)
+5. [Build the Lightpack filter interface](#5-build-the-lightpack-filter-interface-windows)
+6. [Build the installer file](#6-build-the-installer-file)
 
 Alternatively, if the file has a **build.py** script, you can run it in that folder and it should build the solution. _Note that you must open a *sln project in Visual Studio before running the python script_.
 
