@@ -34,10 +34,9 @@ Go [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building
 
 #Building the Source
 
-1. [Getting the Source](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building-the-Source#1-getting-the-source)
-2. [Build Lightpack C++ API](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building-the-Source#2-build-lightpack-c-api)
-3. [Build Lightpack Directshow filter](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building-the-Source#3-build-lightpack-nodejs-extension)
-4. [Build Lightpack Node.js extension](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building-the-Source#4-build-lightpack-directshow-filter-windows)
-5. [Build Application mutex Node.js extension](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building-the-Source#5-build-application-mutex-nodejs-extension-windows)
-6. [Build the Lightpack filter interface](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building-the-Source#6-build-the-lightpack-filter-interface-windows)
-7. [Build the installer file](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building-the-Source#7-build-the-installer-file)
+1. [Build Lightpack C++ API](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building-the-Source#1-build-lightpack-c-api)
+2. [Build Lightpack Directshow filter](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building-the-Source#2-build-lightpack-nodejs-extension)
+3. [Build Lightpack Node.js extension](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building-the-Source#3-build-lightpack-directshow-filter-windows)
+4. [Build Application mutex Node.js extension](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building-the-Source#4-build-application-mutex-nodejs-extension-windows)
+5. [Build the Lightpack filter interface](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building-the-Source#5-build-the-lightpack-filter-interface-windows)
+6. [Build the installer file](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building-the-Source#6-build-the-installer-file)
