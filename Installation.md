@@ -20,9 +20,9 @@
 
 4. Done. Now you can check setting up with [Media Player Classic](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Setup-with-Media-Player-Classic)
 
-#Uninstall
+# Uninstall
 
-##From Installer
+## From Installer
 
 1. Go to **Programs and Features** from Control Panel
 
@@ -36,7 +36,7 @@
 
 6. Done
 
-##From package
+## From package
 
 1. Go to the folder you placed your files
 
