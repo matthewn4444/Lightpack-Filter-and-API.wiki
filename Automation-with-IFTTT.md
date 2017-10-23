@@ -33,4 +33,4 @@ From the description in [Usage](https://github.com/matthewn4444/Lightpack-Filter
 1. Input the URL from the last section into a field representing which event you wish to trigger on.
 2. Set the time window you wish this event can occur on. If _anytime_ then it will always run.
 3. Turn on the switch to allow this rule to work.
-4. **OPTIONAL** You can specify a timeout between each event (video play, pause and close) so that each IFTTT request can run. Sometimes the second request may not run such that if you pause and close a window, the close event will run but IFTTT will not do anything. Adding a delay will allow each event to run.
+4. **OPTIONAL** You can specify a timeout between each event (video play, pause and close) so that each IFTTT request can run. Sometimes the second request may not run such that if you pause and close a window near the same time, the pause event will successfully run, but close event will run after and IFTTT will not do anything. Adding a delay will allow each event to run.
