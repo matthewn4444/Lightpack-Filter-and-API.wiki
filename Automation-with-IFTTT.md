@@ -28,6 +28,8 @@ Starting from version 0.7.0, there is a new tab for _"Automation"_ allowing you 
 
 ## Add URL to Lightpack Filter
 
+[Imgur](https://i.imgur.com/tCZ33Sn.jpg)
+
 From the description in [Usage](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Usage#automation)
 
 1. Input the URL from the last section into a field representing which event you wish to trigger on.
