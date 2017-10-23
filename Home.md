@@ -12,12 +12,12 @@ Choose either installation or unzip the package anywhere on your computer
 
 Go [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Installation) for more information on setup and usage.
 
-###Source Code
+### Source Code
 - [Source code (zip)](https://github.com/matthewn4444/Lightpack-Filter-and-API/archive/v0.7.0.zip)
 
 Go [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building-the-Source) for compile and building instructions.
 
-#Usage
+# Usage
 
 - [Setup Lightpack filter with Media Player Classic](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Setup-with-Media-Player-Classic)
 - [How to use the Lightpack filter interface](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Usage)
