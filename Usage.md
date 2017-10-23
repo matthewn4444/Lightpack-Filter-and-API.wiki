@@ -40,19 +40,33 @@ _These settings will take in affect when the USB is plugged in_
 
 ![Positions settings](http://i.imgur.com/nku4VIM.png)
 
-1. Edit LEDs Positions: When you hover over an LED, it will make all the other LEDs grey color and the one you hover is red. The rectangles show where the colors will be averaged to send to the lights at the back of the television.
+1. **Edit LEDs Positions**: When you hover over an LED, it will make all the other LEDs grey color and the one you hover is red. The rectangles show where the colors will be averaged to send to the lights at the back of the television.
 
-2. Fullscreen: enter fullscreen mode to edit the LED positions
+2. **Fullscreen**: enter fullscreen mode to edit the LED positions
 
-3. Width Percentage: this defines the width of the vertical LEDs (left and right)
+3. **Width Percentage**: this defines the width of the vertical LEDs (left and right)
    
    - Faster and more accurate when smaller
 
-4. Height Percentage: this defines the height of the horizontal LEDs (top and bottom)
+4. **Height Percentage**: this defines the height of the horizontal LEDs (top and bottom)
    
    - Faster and more accurate when smaller
 
-5. Restore Defaults: reset the the sliders and LEDs to their default values
+5. **Restore Defaults**: reset the the sliders and LEDs to their default values
+
+## Automation
+
+![Automation settings](http://i.imgur.com/tCZ33Sn.png)
+
+Attach URLs to run when the video **Plays**, **Pauses **or **Closes**. You can do clever things such as run IFTTT requests (instructions) to automate turning your lights on or off when watching videos (or run local server urls). It will execute a GET command for the URL provided. Also note that you must turn it on to use it and you can restrict it to a time window or allow it to run _anytime_.
+
+1. **Event Url**: Enter a Url for this application to run when the event occurs.
+
+2. **Time Window**: Specify a time to allow this rule to run.
+
+3. **Enable/Disable**: This switch allows you to quickly turn off or on this rule.
+
+4. **Delayed Time**: Some services like IFTTT has slow turn around and multiple events could run at once, allow each event to run by delaying the time between events. Default is 0 (time is in milliseconds).
 
 ## Connection
 
@@ -62,9 +76,9 @@ _These settings will only work when Media Player Classic or any other video play
 
 The title bar says how many lightpack leds are connected.
 
-1. Lightpack is (not) connected: this tells the user if the lights are connected to the interface
+1. **Lightpack is (not) connected**: this tells the user if the lights are connected to the interface
 
-2. Communication Port: Change the port to communicate to the media player (leave at default)
+2. **Communication Port**: Change the port to communicate to the media player (leave at default)
 
 3. **Multiple Lightpacks only**: Sometimes multiple Lightpack modules will be read in the incorrect order. Swap the modules (by dragging and dropping) here to force this app to read the modules in the new order without needing to repositioning all the leds in the other tab. 
 
