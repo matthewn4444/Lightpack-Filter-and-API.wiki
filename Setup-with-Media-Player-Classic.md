@@ -8,13 +8,13 @@
 
 1. Open the application, right-click anywhere on the application and then click options ![Opening settings](http://i.imgur.com/WVpXlJz.png)
 
-2. Click **External Filters** from the navigation ![External filters](http://i.imgur.com/WAfbsqr.png)
+2. Click **External Filters** from the navigation ![External filters](http://i.imgur.com/hgdSTd9.png)
 
-3. Click **Add Filter** to look for the Lightpack filter ![Add filter](http://i.imgur.com/xJYsZOV.png)
+3. Click **Add Filter** to look for the Lightpack filter ![Add filter](http://i.imgur.com/1JZQOyo.png)
 
 4. Find the **Lightpack** filter and press ok ![Finding filter](http://i.imgur.com/GvqiTrr.png)
 
-5. Make sure Lightpack is checked and Prefer ![Checked and prefer](http://i.imgur.com/TS9sevF.png)
+5. Make sure Lightpack is checked and Prefer ![Checked and prefer](http://i.imgur.com/uKjgBhf.png)
 
 6. Press ok and exit the application
 
