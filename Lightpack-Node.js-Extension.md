@@ -4,7 +4,7 @@ Note that this only compatible with **Node-webkit applications.**
 
 ## Compile
 
-Instructions for compiling this project is [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building-the-Source#3-build-lightpack-nodejs-extension).
+Instructions for compiling this project is [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building-the-Source#2-build-lightpack-nodejs-extension).
 
 ## Add to Project
 
