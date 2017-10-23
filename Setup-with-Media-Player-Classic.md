@@ -6,7 +6,7 @@
 
 # Edit Media Player Classic Settings
 
-1. Open the application, right-click anywhere on the application and then click options ![Opening settings](http://i.imgur.com/WVpXlJz.png)
+1. Open the application, right-click anywhere on the application and then click options ![Opening settings](http://i.imgur.com/EoMmDCJ.png)
 
 2. Click **External Filters** from the navigation ![External filters](http://i.imgur.com/hgdSTd9.png)
 
