@@ -8,7 +8,7 @@ Make sure you setup Media Player Classic (go [here](https://github.com/matthewn4
 
 This application will automatically open when a media player with the Lightpack filter is opened (for example [MPC](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Setup-with-Media-Player-Classic)). At this point the application will be minimized to the tray. If you are not playing a video, you can double click the icon on your desktop.
 
-![tray](http://i.imgur.com/RgAawWW.png)
+![tray](https://i.imgur.com/MYC5H9Q.png)
 
 To open the application, you can click the icon. To close it, you can right-click it and close the application. 
 
@@ -20,7 +20,7 @@ While the video player is running, closing the interface will minimize the appli
 
 _These settings will take in affect when the USB is plugged in_
 
-![Lights settings](http://i.imgur.com/nku4VIM.png)
+![Lights settings](http://i.imgur.com/RgAawWW.png)
 
 1. **Enable Lights**: Switch button that will turn lights off or on
 
@@ -38,7 +38,7 @@ _These settings will take in affect when the USB is plugged in_
 
 _These settings will take in affect when the USB is plugged in_
 
-![Positions settings](http://i.imgur.com/PiNsgNT.png)
+![Positions settings](http://i.imgur.com/nku4VIM.png)
 
 1. Edit LEDs Positions: When you hover over an LED, it will make all the other LEDs grey color and the one you hover is red. The rectangles show where the colors will be averaged to send to the lights at the back of the television.
 
@@ -58,7 +58,7 @@ _These settings will take in affect when the USB is plugged in_
 
 _These settings will only work when Media Player Classic or any other video player is running_
 
-![Connection Settings](https://i.imgur.com/9D7xzPR.png)
+![Connection Settings](https://i.imgur.com/2EkGPcr.png)
 
 The title bar says how many lightpack leds are connected.
 
