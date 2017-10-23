@@ -27,3 +27,10 @@ Starting from version 0.7.0, there is a new tab for _"Automation"_ allowing you 
 ``https://maker.ifttt.com/trigger/<event name>/with/key/<your key>``
 
 ## Add URL to Lightpack Filter
+
+From the description in [Usage](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Usage#automation)
+
+1. Input the URL from the last section into a field representing which event you wish to trigger on.
+2. Set the time window you wish this event can occur on. If _anytime_ then it will always run.
+3. Turn on the switch to allow this rule to work.
+4. **OPTIONAL** You can specify a timeout between each event (video play, pause and close) so that each IFTTT can run. Sometimes the second request may not run such that if you pause and close a window, the close event will run but IFTTT will not do anything. Adding a delay will allow each event to run.
