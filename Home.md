@@ -32,7 +32,7 @@ Go [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building
 - [Application Mutex Node.js extension](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/App-Mutex-%28Nodejs-extension%29)
 - [Prismatik Node.js API](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Prismatik-Node.js-API)
 
-#Building the Source
+# Building the Source
 
 1. [Build Lightpack C++ API](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building-the-Source#1-build-lightpack-c-api)
 2. [Build Lightpack Directshow filter](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building-the-Source#2-build-lightpack-nodejs-extension)
