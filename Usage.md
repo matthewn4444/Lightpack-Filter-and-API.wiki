@@ -95,5 +95,4 @@ The title bar says how many lightpack leds are connected.
 
 If the video doesn't work please file an issue.
 
-If the video crashes after exits, video is flipped, or it is not playing or rendering video, please visit [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Setup-with-Media-Player-Classic#issues-with-mpc-and-other-filters)
-
+10bit videos will be fixed soon.
