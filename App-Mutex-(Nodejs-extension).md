@@ -4,7 +4,7 @@ Note that this is only compatible with **Windows and Node-webkit applications.**
 
 ## Compile
 
-Instructions for compiling this project is [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building-the-Source#5-build-application-mutex-nodejs-extension-windows).
+Instructions for compiling this project is [here](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Building-the-Source#4-build-application-mutex-nodejs-extension-windows).
 
 ## Add to Project
 
