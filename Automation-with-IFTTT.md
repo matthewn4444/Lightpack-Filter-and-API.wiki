@@ -1,6 +1,6 @@
 # What is IFTTT?
 
-IFTTT is a platform that allows you to control your smart devices with Alexa, Google home etc. It stands for _"If then then that"_ essentially allowing you to choose a trigger and cause an outcome. For example you can have "Google Assistant" be the trigger with a certain voice command and LIFX can be the outcome where if you say "Turn off my lights", it will turn off your LIFX lights. For more information on how IFTTT works, please visit their (homepage)[https://ifttt.com]
+IFTTT is a platform that allows you to control your smart devices with Alexa, Google home etc. It stands for _"If then then that"_ essentially allowing you to choose a trigger and cause an outcome. For example you can have "Google Assistant" be the trigger with a certain voice command and LIFX can be the outcome where if you say "Turn off my lights", it will turn off your LIFX lights. For more information on how IFTTT works, please visit their (homepage)[https://ifttt.com/]
 
 # How does IFTTT work with Lightpack Filter?
 
