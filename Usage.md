@@ -58,7 +58,7 @@ _These settings will take in affect when the USB is plugged in_
 
 ![Automation settings](http://i.imgur.com/tCZ33Sn.png)
 
-Attach URLs to run when the video **Plays**, **Pauses **or **Closes**. You can do clever things such as run IFTTT requests (instructions) to automate turning your lights on or off when watching videos (or run local server urls). It will execute a GET command for the URL provided. Also note that you must turn it on to use it and you can restrict it to a time window or allow it to run _anytime_.
+Attach URLs to run when the video **Plays**, **Pauses** or **Closes**. You can do clever things such as run IFTTT requests (instructions) to automate turning your lights on or off when watching videos (or run local server urls). It will execute a GET command for the URL provided. Also note that you must turn it on to use it and you can restrict it to a time window or allow it to run _anytime_.
 
 1. **Event Url**: Enter a Url for this application to run when the event occurs.
 
