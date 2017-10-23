@@ -6,7 +6,7 @@ Make sure you setup Media Player Classic (go [here](https://github.com/matthewn4
 
 # Accessing the Application
 
-This application will automatically open when a media player with the Lightpack filter is opened (for example [MPC](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Setup-with-Media-Player-Classic)). At this point the application will be minimized to the tray.
+This application will automatically open when a media player with the Lightpack filter is opened (for example [MPC](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Setup-with-Media-Player-Classic)). At this point the application will be minimized to the tray. If you are not playing a video, you can double click the icon on your desktop.
 
 ![tray](http://i.imgur.com/MYC5H9Q.png)
 
