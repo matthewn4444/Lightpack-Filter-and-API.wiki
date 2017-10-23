@@ -10,7 +10,7 @@
 
 4. Done. Now you can set up this filter with [Media Player Classic](https://github.com/matthewn4444/Lightpack-Filter-and-API/wiki/Setup-with-Media-Player-Classic)
 
-##With package
+## With package
 
 1. Download the package: [lightpack-filter.zip](https://github.com/matthewn4444/Lightpack-Filter-and-API/releases/download/v0.6.2/lightpack-filter.zip?p=232)
 
